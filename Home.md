@@ -20,8 +20,8 @@ This is a fork of the excellent [Gagagu Arduino FFB Yoke 2.0 project](https://gi
 * [Wiring](Wiring)
 * [Yoke handle](Yoke-Handle)
 * [Firmware](Firmware) 
-* [First run & calibration](FirstRun)
-+ [Beep-Codes](https://github.com/barsk/Arduino_FFB_Yoke/wiki/Beep-Codes)
+* [First run & calibration](First-Run)
++ [Beep-Codes](Beep-Codes)
 * [Settings tool](SettingsTool)
 * [Troubleshooting](Troubleshooting)
 
