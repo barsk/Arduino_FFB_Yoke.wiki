@@ -1,4 +1,4 @@
-3D printed parts are discussed [here](3D-Print.md).
+3D printed parts are discussed [here](3D-Print).
 
 
 # Placing the rail and frame
