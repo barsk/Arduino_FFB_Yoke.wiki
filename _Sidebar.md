@@ -1,6 +1,6 @@
 ### [Home](https://github.com/barsk/Arduino_FFB_Yoke/wiki/Home)
 + [Part-List](https://github.com/barsk/Arduino_FFB_Yoke/wiki/Part-List)
-+ [Electronics](/wiki/Electronics.md)
++ [Electronics](Electronics)
 + [3D Print](https://github.com/barsk/Arduino_FFB_Yoke/wiki/3D-Print)
 + [Build-Guide](https://github.com/barsk/Arduino_FFB_Yoke/wiki/Build-Guide)
 + [Wiring](https://github.com/barsk/Arduino_FFB_Yoke/wiki/Wiring)
