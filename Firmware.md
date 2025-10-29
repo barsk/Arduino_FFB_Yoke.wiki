@@ -28,7 +28,10 @@ In "Filter your search", serach for and install:
 * digitalWriteFast by Watterott
 
 ## Board Manager - SparkFun Pro Micro support
-It is optional to download the SparkFun board files, the compiling will work just fine either way. But if you want to have the "proper" board configuration then then follow [this guide](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/installing-windows#windows_boardaddon). Make sure you select the correct version of the board in the last step, i.e the 5V, 16 Mhz version! 
+It is optional to download the SparkFun board files, the compiling will work just fine either way. But if you want to have the "proper" board configuration then then follow [this guide](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide/installing-windows#windows_boardaddon).
+
+> [!Important]
+>Make sure you select the correct version of the board in the last step, i.e the **5V, 16 Mhz version!** 
 
 Otherwise it is fine to use the **Arduino Micro** board in Board Manager, which comes preinstalled in the IDE.
 
@@ -43,43 +46,40 @@ The Arduino_FFB_Yoke.ino is the main project file must be in a directory with th
 ![picture 0](images/Programming_04.png)  
 
 Open this file with Arduino Studio IDE and choose the Arduino Micro Board (doesn't matter if you using micro pro or not)
+
 ![](images/Programming_05.png)
 
-
 Click to Verify to test if everything is all right.
+
 ![](images/Programming_07.png)
 
 Connect the Arduino Micro Pro to the computer and choose the right COM Port.
+
 ![](images/Programming_08.png)
 
 Upload the code to the Arduino.
+
 ![](images/Programming_09.png)
 
 # Using Visual Code and PlatformIO
-
-
 # Multiple Devices
-If you want to use multiple devices than you can change the Joystick ID in the Joystick.h file.
+If you want to use multiple devices then you can change the Joystick ID in the Joystick.h file.
 
 **`define JOYSTICK_DEFAULT_REPORT_ID 0x04`**
 
 # Different Name
-If you want to change the name of the device in the Gamecontroller list open de boards.txt file with an Texteditor (like Notepad++)
+If you want to change the name of the device in the Gamecontroller list open the boards.txt file with a Texteditor (like Notepad++)
 
 **C:\Users\<your username>\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.5\boards.txt**
 find:
-micro.build.vid=0x2341
-
-micro.build.pid=0x8037
-
+micro.build.vid=0x2341<br>
+micro.build.pid=0x8037<br>
 micro.build.usb_product="Arduino Micro"
 
 and change it to (use at your own risk), you can comment out the old value by using a hashmark symbol
 
-micro.build.vid=0x9998
-
-micro.build.pid=0x9998
-
+micro.build.vid=0x9998<br>
+micro.build.pid=0x9998<br>
 micro.build.usb_product="Arduino FFB Yoke"
 
 ![](images/Programming_10.png)
