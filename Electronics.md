@@ -1,8 +1,12 @@
-The hardware in the SimInvent FFB Yoke still uses the original Gagagu 2.0 hardware. I.e the same PCBs are used. However the 74HC165N chip (through hole variant) in the main PCB is **not** used and it should **not** be soldered in place. Instead there are jumpers to be used to hotwire and re-purpose some of the connector inputs directly to the GPIO pins. This has three advantages, firstly the code gets less complex without handling a mux, we save some bytes in the Flash ROM for other software features and we improve the speed of the code.
-
-The Yoke PCB is used exactly as it is. Note that the ordering process below from Gagagu implies that the SMD (surface mount) components are mounted by the factory. This is recommended if you don't happen to have a good soldering knowledge with 0603 resistors and ICs. In case you want to solder the Yoke board SMD components yourself lookup theYoke PCB section of the [Part List](Part-List.md#pcb)
+> [!Note]
+> The hardware in the SimInvent FFB Yoke still uses the original Gagagu 2.0 hardware. I.e the same PCBs are used. However the 74HC165N chip (through hole variant) in the main PCB is **not** used and it should **not** be soldered in place. Instead there are jumpers to be used to hotwire and re-purpose some of the connector inputs directly to the GPIO pins. This has three advantages, firstly the code gets less complex without handling a mux, we save some bytes in the Flash ROM for other software features and we improve the speed of the code.
+>
+>The Yoke PCB is used exactly as in the original project. Note that the ordering process below from Gagagu implies that the SMD (surface mount) components are mounted by the factory. This is recommended if you don't happen to have a good soldering knowledge with 0603 resistors and ICs. In case you want to solder the Yoke board SMD components yourself lookup the Yoke PCB section of the [Part List](Part-List#pcb)
 
 ## Schematic from EasyEDA
+> [!Important]
+> The following parts of this page is from the original Gagagu repo. **This will be updated ASAP** with regard to the use of AS5600 encoders and that the 74HC165N through-hole component should be left out on the Main PCB.<br>
+> However, the ordering process is still valid.
 
 See all EasyEDA Schematic Files (include Gerber) [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA)
 ![](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/EasyEDA/Schematic_FFB_Arduino_Yoke_1.3_Micro.png)
@@ -14,8 +18,7 @@ This Image as PDF file [here](https://github.com/gagagu/Arduino_FFB_Yoke/blob/ma
 
 
 ## PCB
-I have ordered my board on [JLCPCB](https://jlcpcb.com/) but you can order your PCB's from where you want.
-I have ordered the main board without assemby, only the yoke board is party assembled, only smd parts (resistors and ic's).
+I (Gagagu) have ordered my board on [JLCPCB](https://jlcpcb.com/) but you can order your PCB's from where you want. The main board was ordered without assemby, only the yoke board is party assembled, only smd parts (resistors and ICs).
 
 Electronic Files [here](https://github.com/gagagu/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA)
 
