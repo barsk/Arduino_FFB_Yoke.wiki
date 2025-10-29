@@ -14,7 +14,7 @@ The wiring internally can be done with hookup wire, an ethernet cable as mention
 All of the components needs to be grounded. The ground wiring can be achieved in two ways:
 
 * **Common ground**. Connect one wire to a GND connection on the yoke PCB and route that one GND wire up to the yoke buttons in one of the handle sides. Now solder a short GND wire (say black) to the GND post on each of the components and then connect all ends of these with that common GND wire, by twisting the together and then soldering and securing with a shrink tube. 
-* **individual ground wiring**. Route one GND wire from each of the components to the yoke board. This is the intended choice by Gagagu with the PCB design that has a lot of GND connections. However, it will require a lot of wires. 
+* **Individual ground wiring**. Route one GND wire from each of the components to the yoke board. This is the intended choice by Gagagu with the PCB design that has a lot of GND connections. However, it will require a lot of wires. 
 
 I chose the common ground scheme. Now repeat the process with the other yoke handle side.
 
@@ -24,7 +24,8 @@ The buttons signal post simply needs to be routed to a button input with B<numbe
 ### Yoke hat
 The yoke hat occupies the **B0 to B3 inputs** and must be routes *specifically* to match the detection programming in the firmware. I.e so that moving the hat up corresponds to joystick action hat up, and not any other direction.
 
-<Picture todo!>
+> [!Note]
+> Pictures and detailed instructions will be presented here shortly!
 
 ### Shortcut prevention
 Shrink tube or some other means e.g. electrical tape of insulating the bare metal parts are needed to ensure no electrical shortcuts can occur. Special care has to be taken to the buttons that are placed opposite of each other in the top and bottom of the yoke handle.
