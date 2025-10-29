@@ -1,6 +1,5 @@
 3D printed parts are discussed [here](3D-Print).
 
-
 # Placing the rail and frame
 
 The positioning of the rails is critical as i determines the positioning of all other parts. It is also important to position the rails so they are not skewed or misaligned, which will introduce friction and binding. The two methods below will help avoid that. Placing can be done using one of these two following methods:
@@ -27,3 +26,7 @@ The motor mount should be the same distance from the right edge (0.5 mm), but wa
 
 ## Other components
 The other components, motor driver PCB standoffs and the main PCB standoffs are really free to mount anywhere there is place. However the proposed layout is likely the best option.
+
+# Assembling the frame component
+> [!Note]
+> **This will be updated ASAP** with detailed build instructions!
