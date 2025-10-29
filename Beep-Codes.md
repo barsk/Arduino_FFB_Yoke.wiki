@@ -6,7 +6,7 @@ The buzzer is used to communicate feedback of the yoke status
     - Used to indicate endswitch found during calibratiuon process
     - When a serial command has been received successfully
 
-* A low pitch, longer beep - Unhappy sound. **Error!**
+* A low pitch, longer beep - Sad sound. **Error!**
     - Used in calibration if an expected endpoint is not found. This can be caused of:
 
         * Motor power (24V) is off
@@ -15,6 +15,6 @@ The buzzer is used to communicate feedback of the yoke status
         * Encoders not working
     - Used to indicate serial communication error.
 
-See [troubleshooting section](Troubleshooting.md) if error beeps are heard!
+See [troubleshooting section](Troubleshooting) if error beeps are heard!
 
 
