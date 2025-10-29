@@ -1,4 +1,5 @@
-Note that all links below are **examples** to indicate the type of component. Please search locally for a source of supply. It can be noted however that AliExpress, Ebay and similar options is sometimes many times cheaper for some of these components so make your investigations carefully. For the PCB manufacturing there is also Germany based Aisler which I used.  
+> [!NOTE]
+> Note that all links below are **examples** to indicate the type of component. Please search locally for a source of supply. It can be noted however that AliExpress, Ebay and similar options is sometimes many times cheaper for some of these components so make your investigations carefully. For the PCB manufacturing there is also Germany based Aisler which I used.  
 
 # PCB
 
@@ -6,7 +7,7 @@ Note that all links below are **examples** to indicate the type of component. Pl
 
 | Quantity | Name                    | Link                                                                | Comment                                                         |
 | -------- | ----------------------- | ------------------------------------------------------------------- | --------------------------------------------------------------- |
-| 1        | Main Board              | [JLCPCB](https://jlcpcb.com/)                                       | [Ordering](Electronics.md)                                      |
+| 1        | Main Board              | [JLCPCB](https://jlcpcb.com/)                                       | [Ordering](Electronics)                                      |
 | 1        | 2N4401                  | [AliExpress](https://www.aliexpress.com/item/1005005837745852.html) |                                                                 |
 | 1        | 1K resistor, 0.25 W     |                                                                     | used a Resitor Kit                                              |
 | 4        | 10K resistor, 0.25W     |                                                                     | used a Resitor Kit                                              |
@@ -28,7 +29,7 @@ Note that all links below are **examples** to indicate the type of component. Pl
 
 | Quantity | Name                       | Link                                                   | Comment                                                                |
 | -------- | -------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------- |
-| 1        | Yoke Board                 | [JLCPCB](https://jlcpcb.com/)                          | [Ordering](Electronics.md) |
+| 1        | Yoke Board                 | [JLCPCB](https://jlcpcb.com/)                          | [Ordering](Electronics) |
 | 16       | 0603 10K resistor          |                                                        | SMD component, if soldering yourself (see Ordering above)              |
 | 2        | 74HC165D                   |                                                        | SMD component, if soldering yourself (see Ordering above)              |
 | 1        | Momentary Switch On-Off-On | [Amazon SE](https://www.amazon.se/dp/B07H5NX4G9)       | Note, different from Gagau's list (momentary vs 3-pos)                 |
@@ -36,7 +37,7 @@ Note that all links below are **examples** to indicate the type of component. Pl
 | 1        | Push Button (16 mm)        | [Amazon](https://www.amazon.com/gp/product/B079D3ZZ1L) |                                                                        |
 | 1        | Navigation Switch (hat)    | [Amazon](https://www.amazon.com/gp/product/B00E6QM2F0) |                                                                        |
 | x        | M3 Brass Inserts           | [Amazon](https://www.amazon.de/dp/B09NYMQWPW)          |                                                                        |
-| x        | M3 socketed(hex) screws    | [Amazon SE](https://www.amazon.se/dp/B0CKF1RP4D)       | no detailed list                                                       |
+| x        | M3 socketed(hex) screws    | [Amazon SE](https://www.amazon.se/dp/B0CKF1RP4D)       |                                                       |
 
 
 # Other hardware
@@ -82,5 +83,5 @@ Note that all links below are **examples** to indicate the type of component. Pl
 * A wood board (bookshelf, mdf, plywood). A simple 18 mm shelf made in mdf and cut to exactly 275x400 mm is a very good and cheap option. I used a pine shelf, which works but is not optimal, the fibers will pull the drill a bit making it harder to make precise holes and it is more lilkly to twist.<br>A STEP file for the board is provided that makes it easy to CNC route this board as an advanced option.
 
 ## Connectors
-Connectors for the PCBs can be either screw terminals as in table above, plain 2.54 mm pitch pin headers [AliExpress](https://www.aliexpress.com/item/1005007805497764.html), or some other connector type like [JST XH2.54 Connectors](https://www.aliexpress.com/item/1005007749834344.html). Note that the linked example of the JST connectors has no 6 pin variant, also the length of the wires are 140mm, which is to short for some of the wiring. See [Wiring section](Wiring.md) for more information and options.
+Connectors for the PCBs can be either screw terminals as in table above, plain 2.54 mm pitch pin headers [AliExpress](https://www.aliexpress.com/item/1005007805497764.html), or some other connector type like [JST XH2.54 Connectors](https://www.aliexpress.com/item/1005007749834344.html). Note that the linked example of the JST connectors has no 6 pin variant, also the length of the wires are 140mm, which is to short for some of the wiring. See [Wiring section](Wiring) for more information and options.
 
