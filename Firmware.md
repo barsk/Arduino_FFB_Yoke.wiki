@@ -61,7 +61,6 @@ Upload the code to the Arduino.
 
 ![](images/Programming_09.png)
 
-# Using Visual Code and PlatformIO
 # Multiple Devices
 If you want to use multiple devices then you can change the Joystick ID in the Joystick.h file.
 
