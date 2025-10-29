@@ -76,7 +76,7 @@ Select your game device and click on **Properties**. Verify that the joystick fo
 
 ![picture 2](images/InitialStart/joy-cpl-properties.jpg)  
 > [!NOTE] 
-> Never use the Settings tab to calibrate the joystick dialog! No calibration should be done there! The full range of the axis is covered perfectly be the built-in calibration process.
+> Never use the Settings tab to calibrate the joystick dialog! No calibration should be done there! The full range of the axis is covered perfectly by the built-in calibration process.
 
 
 
