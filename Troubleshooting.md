@@ -1,5 +1,5 @@
 ## First run verification
-Make sure you have followed the guidelines of the [First run section](First-Run.md). 
+Make sure you have followed the guidelines of the [First run section](First-Run). 
 
 ## Glitch alert!
 > [!IMPORTANT]
