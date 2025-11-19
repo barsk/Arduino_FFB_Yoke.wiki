@@ -3,7 +3,7 @@
 >
 >The Yoke PCB is used exactly as in the original project. Note that the ordering process below from Gagagu implies that the SMD (surface mount) components are mounted *by the factory*. This is recommended if you don't happen to have a good soldering knowledge with super small 0603 resistors and ICs. If you want to solder the Yoke board SMD components yourself lookup the Yoke PCB section of the [Parts List](Parts-List#pcb)
 >
-> The ordering process part of this page is from the original Gagagu repo. [An updated schematic](https://github.com/barsk/Arduino_FFB_Yoke/Electronic/EasyEDA/Schematic_FFB_Arduino_Yoke_2.1_ProMicro.pdf) for the Main PCB replaces the old where the 74HC165N through-hole component *must* be left out on the Main PCB. Also the TCA9548 I2C module uses the SDA and SCL pins which used to be pitch encoder connector input. **The roll encoder connector is unused!**.
+> The ordering process part of this page is from the original Gagagu repo. [An updated schematic](https://github.com/barsk/Arduino_FFB_Yoke/Electronic/EasyEDA/Schematic_FFB_Arduino_Yoke_2.1_ProMicro.pdf) for the Main PCB replaces the old where the 74HC165N through-hole component *must* be left out on the Main PCB. Also the TCA9548 I2C module uses the SDA and SCL pins which used to be pitch encoder connector input. *The roll encoder connector is unused*, except for the VCC and GND pins used for power to the pitch encoder.
 
 # Schematics
 
@@ -11,7 +11,7 @@ See all EasyEDA Schematic and Gerber files [here](https://github.com/barsk/Ardui
 
 
 # Main PCB
-![Main PCB](https://github.com/gagagu/Arduino_FFB_Yoke/blob/main/Electronic/Overview/Yoke-Schematic_2.0_Hardware_with_2.0.0_Board.jpg)
+![Main PCB](images/Electronics/Arduino_Yoke_2.0_ProMicro_Breadboard.svg)
 
 The required jumper wires are placed like this
 ![Main board with jumpers](images/Electronics/main-pcb-with%20jumpers.jpg)
