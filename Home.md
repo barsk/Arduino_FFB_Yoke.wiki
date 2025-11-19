@@ -1,28 +1,30 @@
 
 # SimInvent FFB Yoke
-**Disclamer! Use at your own risk! I am not responsible for any injury or damage.**
+This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/gagagu/Arduino_FFB_Yoke). The goals of this fork was to add new features, achieve a smaller footprint, use cheaper and more accurate AS5600 magnetic encoders and maximize pitch travel distance.
 
 ![picture 1](images/21169ba33b6bae37ba7570adfea2a07dccb77aa5b262574a68d43f0db6b112ef.jpg)  
 
 ![Settings tool](images/YokeTool-pitch.jpg)
-
-This is a fork of the excellent [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/gagagu/Arduino_FFB_Yoke). The goals of this fork was to add new features, achieve a smaller footprint, use cheaper and use more accurate AS5600 magnetic encoders and maximize pitch travel distance.
 
 ## Table of contents
 
 * 3D printed parts (todo)
     * thingiverse.com
     * printables.com
-* [3D Print](3D-Print)
-* [Part List](Part-List)
-* [Electronics](Electronics)
-* [Build guide](Building)
-* [Wiring](Wiring)
-* [Yoke handle](Yoke-Handle)
-* [Firmware](Firmware) 
-* [First run & calibration](First-Run)
++ [Parts-List](Parts-List)
++ [Electronics](Electronics)
++ [3D Print](3D-Print)
++ [Build-Guide](Build-Guide)
++ [Wiring](Wiring)
++ [Yoke handle](Yoke-Handle)
++ [Firmware](Firmware) 
++ [First run](First-Run)
++ [Calibration](Calibration)
 + [Beep-Codes](Beep-Codes)
-* [Settings tool](SettingsTool)
-* [Troubleshooting](Troubleshooting)
++ [Settings tool](YokeTool)
++ [Troubleshooting](Troubleshooting)
 
-
+## Use at your own risk
+> [!Caution]
+> DISCLAIMER! I am not responsible for any damage or injury to man or machine. Be careful when handling electric installations, electronics and mechanics. If handling electrical installations (230V) by yourself is not legal in your country or you feel unsure of your competence, take proffessional help! <br>
+The motors are quite strong and can cause serious injuries if not handled with great caution. The yoke handle can move very quickly when power is applied. Be aware of moving parts, belts and pulleys.

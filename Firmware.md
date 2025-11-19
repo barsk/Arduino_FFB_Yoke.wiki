@@ -1,16 +1,18 @@
-The microprocessor has to be a SparkFun Micro Pro or a clone which works just as well. It has to be the 5V, 16 MHz version! The firmware is compiled and uploaded by using a programming IDE (Integrated Development Environment). There are two options:
+The microcontroller has to be a SparkFun Micro Pro or a clone which works just as well. It has to be the 5V, 16 MHz version! The firmware is compiled and uploaded by using a programming IDE (Integrated Development Environment). There are two options:
 
 1) **Microsoft Visual Studio Code** with the **PlatformIO** extension. VS Code can be downloaded and used free of charge. Visual Studio Code with PlatformIO extension has been used under the development of this fork and provides a much more helpful interface and functionality than ArduinoIDE. VS Code however has a steep learning curve and if the intention is to just compile the firmware code and upload to the yoke, then I would suggest using ArduinoIDE.
+
+There are numerous videos on how to get started in VS Code, but here is a [good YT video on the subject](https://www.youtube.com/watch?v=NdgMuZBpyo8).
 
 2) **ArduinoIDE** can be used by simply renaming the topmost "src" folder to "Arduino_FFB_Yoke".
 
 # Using Visual Code and PlatformIO
-This is a more advanced option if you intend to modify code and (possibly) push updates to github.
+This is a more advanced option with better functionality and also integration with Git and Github.
 1) Download [VS Code](https://code.visualstudio.com/)
 2) Download [PlatformIO](https://platformio.org/) extension
 3) [Get started with PlatformIO](https://docs.platformio.org/en/latest/) 
 4) Download the latest release source code from the GitHub Repo found in the Release section, or use the git clone functionality in VS Code.
-5) Compile and Upload to the microprocessor.
+5) Compile and Upload to the microcontroller.
 6) Optionally use the Serial Monitor for debugging 
 
 # Using Arduino IDE

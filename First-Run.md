@@ -1,6 +1,6 @@
 # Prerequisities
 
-It is assumed that the yoke is built as described in the [build-guide](Build-Guide.md).
+It is assumed that the yoke is built as described in the [build guide](Build-Guide.md).
 
 # Step 1 - Electric verification
 > [!Caution]
@@ -22,11 +22,11 @@ In the Serial Monitor all Sensor and Button states will be displayed (image from
 ![serial debug](images/InitialStart/serial-debug.jpg)  
 * Move the yoke handle fully left & right and make sure the corresponding IR_L and IR_R is showing a "1" at the endstop. Also make sure these are not switched.
 * Move the yoke fully forward and back. The fully inward position correesponds to IR_DN (as this is how an airoplane would fly when pushing yoke in). Make sure both endstops are working and not switched.
-* When moving the yoke handle from **left to right**, make sure the X-axis (roll) positional value **increases**.
-* When moving the yoke from **pushed in to pulled out**, i.e pitch down to pitch up, make sure the Y-axis (pitch) positional value **increases**.
-* Verify that all buttons in the yoke handle are working by pushing on them (also the hat button) and moving the hat left/right/up/down. The corresponding hat up/down/left/right indications should activate, this is important otherwise the hat directiosn will be wrong in every game. The other buttons are not important as to which button number they are connected. The buttons are bound in games regardless of their number.
+* When moving the yoke handle from **left to right**, make sure the X-axis (roll) positional value ***increases***.
+* When moving the yoke from **pushed in to pulled out**, i.e pitch down to pitch up, make sure the Y-axis (pitch) positional value ***increases***.
+* Verify that all buttons in the yoke handle are working by pushing on them (also the hat button) and moving the hat up/down/left/right. The corresponding hat up/down/left/right indications in the serial log should be in sync, this is important otherwise the hat directions will be wrong in every game. The other buttons are not important as to which button number they are connected. The buttons are bound individually in game regardless of their number.
 
-*I made the actual wiring of the hat connections to the yoke board a bit differently than Gagagu in the original project and changed in code so that wiring and decoding is in sync. If you follow my instructions in the [Wiring section](Wiring) it will work the same. If you end up with another wiring and have other hat directions, then you can either check the wiring to the Yoke PCB connectors or modify the code in Multiplexer.cpp to comply.*
+*I made the actual wiring of the hat connections to the yoke board a bit differently than Gagagu in the original project and changed in code so that wiring and decoding is in sync. Please follow my instructions in the [Wiring section](Wiring). If you end up with another wiring and have other hat directions, then you can either move the wiring to the Yoke PCB or modify the code in Multiplexer.cpp to comply.*
 
 # Step 3 - Full initial calibration 
 > [!CAUTION] 
