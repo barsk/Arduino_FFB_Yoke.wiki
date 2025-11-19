@@ -8,9 +8,10 @@ This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/g
 
 ## Table of contents
 
-* 3D printed parts (todo)
-    * thingiverse.com
-    * printables.com
+* 3D printed parts:
+    * In the CAD folder of this repo
+    * thingiverse.com (todo)
+    * printables.com (todo)
 + [Parts-List](Parts-List)
 + [Electronics](Electronics)
 + [3D Print](3D-Print)
