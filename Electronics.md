@@ -56,46 +56,46 @@ Please refer to the [Yoke handle section](Yoke-Handle) for how top wire all up!
 I have ordered my board on [JLCPCB](https://jlcpcb.com/) but you can order your PCB's from where you want. The main board was ordered without assemby, only the yoke board is party assembled, only smd parts (resistors and ICs).
 
 Sign in into the site and click to "order now". Add the gerber file Gerber_FFB_Arduino_Yoke_2.0_ProMicro_PCB.zip from this GitHub repository to it.
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_01.png)
+![](images/PCB_Order/Order_01.png)
 
 The File will be uploaded.
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_02.png)
+![](images/PCB_Order/Order_02.png)
 
 I prefere to use blue boards so i had swiched to blue. You can use every color you want.
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_03.png)
+![](images/PCB_Order/Order_03.png)
 
 Click "SAVE TO CARD" to add this board to the basket.
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_04.png)
+![](images/PCB_Order/Order_04.png)
 
 Upload the "Gerber_FFB_Arduino_Yoke_2.0_YokeBoard_PCB.zip" file for the YokeBoard to a new order and switch to blue color (if you like).
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_05.png)
+![](images/PCB_Order/Order_05.png)
 
 Enable "PCB Assembly"
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_06.png)
+![](iImages/PCB_Order/Order_06.png)
 
 Leave all settings as they are and click to "NEXT".
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_07.png)
+![](iImages/PCB_Order/Order_07.png)
 
 A board preview is shown. Click to "NEXT".
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_08.png)
+![](images/PCB_Order/Order_08.png)
 
 Add (upload) the Bom File "BOM_FFB_Arduino_Yoke_2.0_YokeBoard.csv"
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_09.png)
+![](iImages/PCB_Order/Order_09.png)
 
 Add (upload) the CPLFile "PickAndPlace_PCB_FFB_Arduino_Yoke_2.0"
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_10.png)
+![](iImages/PCB_Order/Order_10.png)
 
 Click to "Process BOM & CPL"
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_11.png)
+![](images/PCB_Order/Order_11.png)
 
 All added parts are shown. This are only the IC's and Resistors. Klick to "NEXT"
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_12.png)
+![](images/PCB_Order/Order_12.png)
 
 A preview will be shown. Click to "NEXT"
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_13.png)
+![](images/PCB_Order/Order_13.png)
 
 You have to add an product description. I have choosed "other" and "hobby". Click to "SAVE TO CARD".
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_14.png)
+![](images/PCB_Order/Order_14.png)
 
 Finish. The rest, payment and delivery is up to you and depends on you favorites and country.
-![](https://github.com/barsk/Arduino_FFB_Yoke/Images/PCB_Order/Order_15.png)
+![](images/PCB_Order/Order_15.png)
