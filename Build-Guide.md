@@ -123,7 +123,7 @@ Another solution is to use a **mount paste for carbon components on bikes** that
 
 12) Put the 12T motor pulley into the belt and *simultaneously push both the motor pulley and 56T pulley in *tight* with the frame*. You will now see if the belt tension is right. It should take up the slack and just a bit more, but not be tight! That will only cause friction. If not correct remove the motor and adjust the bracket. 
 > [!Important]
-> When removing or inserting the motor pulley and belt, always use the technique as above to of releasing the hose clamp and sliding the pulleys simultaneusly in or out. There will be a lot of side force otherwise if you try to force the motor pulley off with the belt tight.
+> When removing or inserting the motor pulley and belt, always use the technique as above of releasing the hose clamp and sliding the two pulleys *simultaneusly* in or out. There will be a lot of side force otherwise if you try to force the motor pulley off with the belt tight.
 
 13) Roll the big 56T pulley back and forward, this will help center the motor pulley in the correct spot with the belt centered. Now tighten the motor pulley.
 
