@@ -1,3 +1,6 @@
+> [!NOTE]
+> *An enclosure box for the 24V power supply is currently in development and will be released later.*
+
 # Filament and general settings
 PETG is recommended for all parts except the casing and the Yoke handle that can be in PLA. PETG is stronger and can handle higher temperatures. The motors can become warm, and PLA softens already around 60 degrees. PETG can handla up to 90-100 degrees. The chain link is probably also best with PETG as that material is mopre springy and do not create slop over time if under constant load. PLA on the other hand looses its springiness over time if under constant load.
 
