@@ -1,7 +1,7 @@
 
-The Yoke controller handle is based on Cadet 2.0 from Thingiverse [see here](https://www.thingiverse.com/thing:4884092). However remixed so that the mounting works with a 25 mm carbon tube. Also the hat fix plate now has insets for 3 mm brass melt-in threads instead of 2 mm. The base has been reworked for increased strength.
+The Yoke controller handle is based on Cadet 2.0 from Thingiverse [see here](https://www.thingiverse.com/thing:4884092). However remixed so that the mounting works with a 25 mm carbon tube. Also the hat mounting plate now has insets for 3 mm brass melt-in threads instead of 2.5 mm. The base has been reworked for increased strength.
 
-[There is a video](https://youtu.be/mIO1B-M6C_E?si=0cZwJP4kh9LYSON9&t=551) from the creator Cadet Yoke where you can get some tips on the process of mounting and soldering the buttons in the handle. Also note that other parts of the video is not relevant for our build. 
+[There is a video](https://youtu.be/mIO1B-M6C_E?si=0cZwJP4kh9LYSON9&t=551) from the creator of the Cadet Yoke where you can get some tips on the process of mounting and soldering the buttons in the handle. Also note that other parts of the video is not relevant for our build. 
 
 ## Yoke tube wiring
 The wiring from the Yoke PCB  through the yoke tube to the main circuit board requires a long cabling with 6 individual wires. I used an old cat5 ethernet (network) cable which contains 8 wires. Try finding an cable that is fairly flexible and soft and has stranded wires, not an ethernet cable for installation which normally is solid core! 
