@@ -1,6 +1,6 @@
 # Prerequisities
 
-It is assumed that the yoke is built as described in the [build guide](Build-Guide.md).
+It is assumed that the yoke is built as described in the [build guide](Build-Guide).
 
 # Step 1 - Electric verification
 > [!Caution]
@@ -15,7 +15,7 @@ Here we enable the SERIAL_DEBUG mode and make sure that IR sensors, encoders and
 
 * Open the Project with Arduino IDE and uncomment the Serial Debug line in the defines.h
 ![](images/InitialStart/Start_01.png)
-* Upload the firmware to the Arduino (see section [Firmware](Firmware.md)). Please make sure **motor power (24V) is unconnected** before uploading! If power is on and the yoke initiates a calibration while sensors or encoders are not verified, it can behave erratically.
+* Upload the firmware to the Arduino (see section [Firmware](Firmware)). Please make sure **motor power (24V) is unconnected** before uploading! If power is on and the yoke initiates a calibration while sensors or encoders are not verified, it can behave erratically.
 * Open the Serial Monitor.
 ![](images/InitialStart/Start_02.png)
 In the Serial Monitor all Sensor and Button states will be displayed (image from VS Code).
@@ -54,7 +54,7 @@ If the above steps are verified, then comment out the SERIAL_DEBUG line and uplo
 
 If a low pitch (sad) beep is heard and calibration stops, something went wrong. Enable Serial Monitor, restart the calibration process with the button and observe the logging, there should be some info on what failed hopefully. Maybe the motors ran in the wrong direction, or power was not on? Carefully investigate each step in the sequence above and see if a specific step 
 
-If all went well. **Congratulations! You yoke works!** Now try to run the calibration again (push button) without hands on. It should work fine with a smooth motion.
+If all went well. **Congratulations! You yoke is working!** Now try to run the calibration again (push button) without hands on. It should work fine with a smooth motion.
 
 # Step 4 - Subsequent quick calibration
 Every time that the yoke gets connected after a full calibration has been completed it will auto-calibrate the roll axis as the encoders give *absolute* angle positions and the roll movement is within one revolution. The pitch axis needs to find a reference point (endstop) since its movement is more than one revolution and we don't know where we are at start. So when plugging in the yoke it will move to the pitch down endstop (fully in), and when found return to center. This is quick!
@@ -68,15 +68,16 @@ Try pulling the USB connector out and then reconnect. Yoke pulls in and the yoke
 # Step 5 - Verify Joystick in Windows
 
 The control panel settings is located under **Control panel->Hardware and sound->Devices and printers**
-Under this overview you should be able to locate "Arduino Micro", "SparkFun Pro Micro" (depending of which "board" was selected during compilation) or the name you set yourself via the instructions in the [Firmware section](Firmware.md). Right click and select **Game device settings**. Another simpler way is to click on the Windows ikon on the left hand side in the taskbar and type **joy.cpl" + Enter**. This dialog should appear:
+Under this overview you should be able to locate "Arduino Micro", "SparkFun Pro Micro" (depending of which "board" was selected during compilation) or the name you set yourself via the instructions in the [Firmware section](Firmware). Right click and select **Game device settings**. Another simpler way is to click on the Windows ikon on the left hand side in the taskbar and type **joy.cpl" + Enter**. This dialog should appear:
 
 ![picture 1](images/InitialStart/joy-cpl.jpg)  
 
 Select your game device and click on **Properties**. Verify that the joystick follows the yoke movements perfectly in the Test tab. Click on the buttons and verify that they light up accordingly. The hat should follow the exact movements of the physical one.
 
 ![picture 2](images/InitialStart/joy-cpl-properties.jpg)  
+
 > [!NOTE] 
-> Never use the Settings tab to calibrate the joystick dialog! No calibration should be done there! The full range of the axis is covered perfectly by the built-in calibration process.
+> Never use the Windows settings to calibrate the joystick axis! No calibration should be done there! The full range of the axis is covered perfectly by the built-in calibration process.
 
 
 
