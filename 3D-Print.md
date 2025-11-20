@@ -61,7 +61,7 @@ Best printed in PLA and with support. It also needs good strength, so the genera
 
 The lid of the centre compartment is composed of several internal parts, i.e the logo. In the slicer these parts can be set to a different color for a nice effect if you have a printer capable of multi color print.
 
-[lid](images/3D%20Print/handle-lid.jpg)
+![lid](images/3D%20Print/handle-lid.jpg)
 
 # Casing
 The casing is split in four parts which all are printed with the top side laying flat down. *No support needed*.
