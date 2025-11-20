@@ -28,8 +28,7 @@ This image is clearer of the internal connections
 
 ![perfboard](images/Electronics/frame-pcb-fritzing.png)
 
-The image above shows the perfboard connections and it just requires a bridging with a bit of solder like so (image from backside)
-
+The image below show the perfboard connections and it just requires bridging with (a lot) of solder like so (image from backside)
 ![perfboard](images/Electronics/frame-perfboard-bottom.jpg)
 
  There are a four unused screw holes on the frame top useful for attaching zip ties or whatever. Drill a 3.5 mm hole in the perfboard corner and attach the perfboard with a M3 screw in one of those holes.
@@ -47,15 +46,15 @@ The encoder modules uses I2C which requires two data wires, SD and SC for commun
 > Note all the 24V cables routed along the outer edge.<br> 
 ![left view](images/left%20side.jpg)
 
-For all 24V cables I used 1.5 mm^2 cables often used in the automobile world. These cables are just stiff enough to position them where you want them and they stay there, but still flexes perfectly. I found I needed no cable chain for these cables. 0.75 mm^2 cables may work too, but the stiffness/flexiness of the larger cables is pretty perfect.
+For all 24V cables I used 1.5 mm^2^ RKUB cables often used in the automobile world. These cables are just stiff enough to position them where you want them and they stay there, but still flexes perfectly. I found I needed no cable chain for these cables. 0.75 mm^2^ cables may work too, but the stiffness/flexiness of the larger cables is pretty perfect.
 
 ![picture 18](images/a1ea58158e00f8347aa8aadebc424bcc5cdec1630f3de254e44d9bf2e8b489a1.jpg)  
 
 ### Motor power wiring
 The motors are powered from the BTS7960 motor drivers. 
 
-* Run a 1.5 mm^2 cable from the **M+** and **M-** to the 24V power supply **plus** and **minus** poles respectively. Take care not to reverse polarity as the motors will inverse direction. Route these cables far away from the Arduino 5V system (see pictures). 
-* Run a 1.5 mm^2 cable from the **B+** and **B-** to the motors soldering tabs. One of the soldering tabs is near a red dot marker which identifies the plus pole that mates with **B+**. **B-** goes to the other tab. Take care not top reverse polarity. 
+* Run a 1.5 mm^2^ cable from the **M+** and **M-** to the 24V power supply **plus** and **minus** poles respectively. Take care not to reverse polarity as the motors will inverse direction. Route these cables far away from the Arduino 5V system (see pictures). 
+* Run a 1.5 mm^2^ cable from the **B+** and **B-** to the motors soldering tabs. One of the soldering tabs is near a red dot marker which identifies the plus pole that mates with **B+**. **B-** goes to the other tab. Take care not top reverse polarity. 
 
 ### Wiring 24V to Power Supply
 The termination of the 24V cables to the 24V power supply is done with banana connectors. XT60 connectors is a very good or even better alternative. Make sure to have female plugs on the supply casing and male plugs on the wire coming from the yoke! Make the 24V motor cable to the power supply long enough, I have it at around 70 cm in length.
@@ -68,7 +67,7 @@ Make sure the banana connectors is rated for 10A minimum, **not all are!** Pleas
 A switch for the 24V power reachable from the yoke front panel is ***needed***, so you can easily power off the motors! This is in case something goes wrong, or the game itself is emitting forces wildly (like in a crash scenario).  
 
 > [!Important]
-<**I highly recommend you never leave the yoke unattended with motor power enabled! Always switch off power!** In case something goes wrong and the motors are pushing against an endstop, the motors may get very warm and may even cause a fire!
+**I highly recommend you never leave the yoke unattended with motor power enabled! Always switch off power!** In case something goes wrong and the motors are pushing against an endstop, the motors may get very warm and may even cause a fire!
 
 A 19x13 mm push-in rocker switch for 24V, 10A is used in the casing and connected with a 3 mm green LED lighting up when power is on. Mine is actually 125V 6A, but it seems fine. 
 
@@ -93,9 +92,7 @@ One fan controller has a spot on the PCB standoff and is to be used for the pitc
 If you opt for a separate controller for the second (optional) fan, you may mount that controller on top of the frame in a spare screw hole. Route 24V wiring for that fan via the cable chain.
 
 > [!Note] 
-> There is a *possibility* that the speed limiter function that rapidly enables/disables motor power may cause intereference in the 5V system may affect the cable chain wiring. This is unverified at this point, and may not be a problem at all, as I think those problems arise in the motor wiring from the BTS7960 specifically. But I think I should point out this possible problem. Please report you findings by raising an Issue or discuss this in the Discord channel.
-
-
+> There is a *possibility* that the speed limiter function that rapidly enables/disables motor power may cause interference in the cable chain wiring if an extra 24V fan controller is mounted in the frame and fed by power throuh the cable chain. *This is unverified at this point*, and may not be a problem at all. But I think I should point out this possible problem. I do not currently run a separate fan controller for the roll heatsink and thus have no such problems. Please report your findings by raising an Issue or discuss this in the Discord channel if this becomes a problem.
 
  # General wiring guidelines
 
@@ -131,4 +128,4 @@ f you plan to do more diy projects you may opt to get a special tool for crimpin
 ![picture 15](images/7ed4801330f1dc158e06917c9745b2dcb1700707582dfbf62711f2aff89cefae.jpg)  
 
 ## Wire bending and breakage
-Great care must be taken so that wires are not bent too hard at small radius. The bigger the radius the better. For this reason a chain link was introduced in the design which effectlively makes the cable management a breeze for all cables coming fron the yoke handle and the carriage frame. 
+Great care must be taken so that wires are not bent too hard at small radius. The bigger the radius the better. For this reason a chain link was introduced in the design which effectlively makes the cable management a breeze for all cables coming from the yoke handle and the carriage frame. 
