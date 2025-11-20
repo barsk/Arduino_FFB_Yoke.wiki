@@ -46,7 +46,7 @@ The encoder modules uses I2C which requires two data wires, SD and SC for commun
 > Note all the 24V cables routed along the outer edge.<br> 
 ![left view](images/left%20side.jpg)
 
-For all 24V cables I used 1.5 mm^2^ RKUB cables often used in the automobile world. These cables are just stiff enough to position them where you want them and they stay there, but still flexes perfectly. I found I needed no cable chain for these cables. 0.75 mm^2^ cables may work too, but the stiffness/flexiness of the larger cables is pretty perfect.
+For all 24V cables I used 1.5 $mm^2$ RKUB low voltage cables often used in the automobile world. These cables are just stiff enough to position them where you want them and they stay there, but still flexes perfectly. I found I needed no cable chain for these cables. 0.75 $mm^2$ cables may work too, but the stiffness/flexiness of the larger cables is pretty perfect.
 
 ![picture 18](images/a1ea58158e00f8347aa8aadebc424bcc5cdec1630f3de254e44d9bf2e8b489a1.jpg)  
 
@@ -54,7 +54,7 @@ For all 24V cables I used 1.5 mm^2^ RKUB cables often used in the automobile wor
 The motors are powered from the BTS7960 motor drivers. 
 
 * Run a 1.5 $mm^2$ cable from the **M+** and **M-** to the 24V power supply **plus** and **minus** poles respectively. Take care not to reverse polarity as the motors will inverse direction. Route these cables far away from the Arduino 5V system (see pictures). 
-* Run a 1.5 mm^2^ cable from the **B+** and **B-** to the motors soldering tabs. One of the soldering tabs is near a red dot marker which identifies the plus pole that mates with **B+**. **B-** goes to the other tab. Take care not top reverse polarity. 
+* Run a 1.5$ mm^2$ cable from the **B+** and **B-** to the motors soldering tabs. One of the soldering tabs is near a red dot marker which identifies the plus pole that mates with **B+**. **B-** goes to the other tab. Take care not top reverse polarity. 
 
 ### Wiring 24V to Power Supply
 The termination of the 24V cables to the 24V power supply is done with banana connectors. XT60 connectors is a very good or even better alternative. Make sure to have female plugs on the supply casing and male plugs on the wire coming from the yoke! Make the 24V motor cable to the power supply long enough, I have it at around 70 cm in length.
