@@ -12,6 +12,7 @@ There are three button next to the USB COM port list:
 * The Sign-off button disconnects
 
 ## The Axis Settings
+![picture 0](images/YokeTool-pitch.jpg)  
 
 ### Axis Effects Strength
 The maximum effect strength for the axis. Too much power can cause motor overheating and belt slipping. Set this to a reasonable value that gives you the effect strength you want. Do bear in mind that using high effect strengths for prolonged times may cause motor overheating problems. Ususally though in a flight sim scenario, with a properly trimmed aircraft forces are not that strong that long. Heatsinks and fans will help counter this.
@@ -36,9 +37,10 @@ This options only exists for the pitch axis. It will limit the travel while stil
 > [!Note]
 > Having a limit on the pitch travel also creates a "cushion" for the yoke when it may be called to the other end of the range by FFB forces which may result in it slamming into the an endstop. This may be the case in MSFS for instance when starting a Free ride and the sim starts with the elevator in a drooped state, as it normally is on the runway before you have gotten the aircraft up to speed and the elevator centers slowly by itself. See also about speed limiter below.
 
-![picture 0](images/YokeTool-pitch.jpg)  
+
 
 ## General Settings
+![picture 1](images/YokeTool-general.jpg)  
 
 ### Default Spring force
 A centering Spring Force for non-FFB games. For games *with* FFB effects this setting has no effect.<br>
@@ -53,8 +55,6 @@ Limits the max speed of the axis. Comes into effect if hands are off and a stron
 This functionality can be disabled fully in the firmware if not wanted.
 
 * Default limiter effect **60%**
-
-![picture 1](images/YokeTool-general.jpg)  
 
 ## Button panel
 
