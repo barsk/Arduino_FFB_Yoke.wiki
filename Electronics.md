@@ -3,11 +3,13 @@
 >
 >The Yoke PCB is used exactly as in the original project. Note that the ordering process below from Gagagu implies that the SMD (surface mount) components are mounted *by the factory*. This is recommended if you don't happen to have a good soldering knowledge with super small 0603 resistors and ICs. If you want to solder the Yoke board SMD components yourself lookup the Yoke PCB section of the [Parts List](Parts-List#pcb)
 >
-> The ordering process part of this page is from the original Gagagu repo. [An updated schematic](https://github.com/barsk/Arduino_FFB_Yoke/Electronic/EasyEDA/Schematic_FFB_Arduino_Yoke_2.1_ProMicro.pdf) for the Main PCB replaces the old where the 74HC165N through-hole component *must* be left out on the Main PCB. Also the TCA9548 I2C module uses the SDA and SCL pins which used to be pitch encoder connector input. *The roll encoder connector is unused*, except for the VCC and GND pins used for power to the pitch encoder.
+> The ordering process part of this page is from the original Gagagu repo. [An updated schematic](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA/Schematic_FFB_Arduino_Yoke_2.1_ProMicro.pdf) for the Main PCB replaces the old where the 74HC165N through-hole component *must* be left out on the Main PCB. Also the TCA9548 I2C module uses the SDA and SCL pins which used to be pitch encoder connector input. *The roll encoder connector is unused*, except for the VCC and GND pins used for power to the pitch encoder.
+
+*In a coming release the main PCB board will be updated with a new optimized design that also integrates the TCA9548 chip!*
 
 # Schematics
 
-See all EasyEDA Schematic and Gerber files [here](https://github.com/barsk/Arduino_FFB_Yoke/Electronic/EasyEDA)
+See all EasyEDA Schematic and Gerber files [here](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA)
 
 
 # Main PCB
@@ -41,7 +43,7 @@ I soldered the wires from the yoke buttons directly, but consider using connecto
 ![Yoke connector](images/Electronics/yoke-board-wiring.jpg)
 
 ## Main cable connector
-For the main cable through the yoke tube I would absolutely recommend using a connector. A pin header variant works fine here.
+For the main cable through the yoke tube I would recommend using a connector. A standard pin header (dupont) variant works fine here.
 
 > [!Tip]
 > Make the slotted hole in the yoke tube where the cable exits just large enough so you can slide this connector through for easy maintenance when needed.
@@ -49,7 +51,7 @@ For the main cable through the yoke tube I would absolutely recommend using a co
 ![Yoke connector](images/Electronics/yoke-pcb-connector.jpg)
 
 ## Wiring the yoke buttons
-Please refer to the [Yoke handle section](Yoke-Handle) for how top wire all up!
+Please refer to the [Yoke handle section](Yoke-Handle) for how to wire everything!
 
 
 # Gagagu Order Process
