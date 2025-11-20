@@ -4,7 +4,7 @@
 > [!Important]
 > Be careful when handling the MGN12H carriages so the balls don't fall out. This is extremely easy to do if the rails they are mounted on is drawn out. If there is just the slightest misalignment when reinserting the rail, the balls will fly everywhere. Yes, I did that. If you need to pull the rail out for whatever reason, do push the plastic factory support thing in to protect the balls *back to back*, with the carriages and rail laying upside down. If you happen to repeat my mistake or need to replace some balls, pull the rail out upside down super gently and then pack the steel wire frame and balls with grease! That will keep them in place and help replacing missing balls. There should always be a gap in the line of balls of at least one or two balls.
 
-The carriages comes dry practically without grease. Online guides sometime recommends grease with PTFE or MoS2 additives. These are **not goood** for bearings with rolling balls! Instead of rolling, the balls will slide and be grinded flat on one side. 
+The carriages comes dry practically without grease. Online guides sometime recommends grease with PTFE or MoS2 additives. These are **not good** for bearings with rolling balls! Instead of rolling, the balls will slide and be grinded flat on one side. 
 A standard NLGI 2 or 1 (1 is lighter) grease is recommended, but the specifics are pretty hard to figure out. I choosed a tube of CRC Multi Grease which is cheap and has precisely the right properties as far as i could figure out. A NLGI 1 type grese might have provided less friction, but it works fine with what I got. Use a syringe with a wide blunt tip to push the grease in. Look for videos on this on YT.
 
 > [!Tip]
@@ -63,8 +63,8 @@ Print the drawing scale 1:1 and no margins, tape it together with clear tape and
 Start by placing the **rightmost rail** (the one nearest the pitch belt) according to the drawing on it proper place. Mark where the two holes should be for the rails. Drill the holes with a 3mm drill *through* the rail, using it as a guide. Now secure the rail screws.
 
 > [!Note] Print from these PDFs and not the image below that is not in scale. For the A3 size you need an A3 capable printer!
-> * [Full size (A3)](https://github.com/barsk/Arduino_FFB_Yoke/Images/PDF/Drill-template-A3.pdf)
-> * [Split in 2 x A4](https://github.com/barsk/Arduino_FFB_Yoke/Images/PDF/Drill-template-2xA4.pdf)
+> * [Full size (A3)](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Images/PDF/Drill-template-A3.pdf)
+> * [Split in 2 x A4](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Images/PDF/Drill-template-2xA4.pdf)
 
 ![picture 1](images/9d14379d00597f1616fd5651a0fdb557614d9150ea63c87a51c87124a31c8690.jpg)  
 
@@ -106,9 +106,10 @@ Use a smaller diameter (ca 3 mm) drill first to make some "pilot" holes and then
     4) The Frame Tube Clamp
     5) Bearing
     6) Put the belt on the 56T pulley. It will be hard to fit later as the pulley is so close to the board.
+    >
     > [!Tip]
     > Use a 120 sandpaper to *gently* rub the tube surface to make it more abrasive, especially where the clamps are. Do not sand so much that it alters the diameter. Also *gently* sand the inner side of the frame clamp and the 56T pulley. Be careful to NOT sand the tube that extends in front of the 56T pulley as we want that nice and shiny!<br>
-    Another solution is to use a **mount paste for carbon components on bikes** that contains small abrasive particles. This paste makes it possible to mount precious carbon handlebars and such with much less torque than what would otherwise be needed, as those lightweight parts are very easy to break. 
+Another solution is to use a **mount paste for carbon components on bikes** that contains small abrasive particles. This paste makes it possible to mount precious carbon handlebars and such with much less torque than what would otherwise be needed, as those lightweight parts are very easy to break. 
 
 8) Position the bearings into their seats and you should have it like this.
 ![picture 6](images/ed84af145ae6375dfaf87cd58e8557a3ef4198d642e190bdb98aa22e497e44e3.jpg)  
@@ -121,7 +122,7 @@ Use a smaller diameter (ca 3 mm) drill first to make some "pilot" holes and then
 11) Push the frame clamp agains the front bearing and secure the inner frame clamp with a M4 screw and nut. Tighten it well! Slippage here will cause slop in pitch travel, and will compromise the accuracy of the roll encoder as it affects the magnet gap.
 
 12) Put the 12T motor pulley into the belt and *simultaneously push both the motor pulley and 56T pulley in *tight* with the frame*. You will now see if the belt tension is right. It should take up the slack and just a bit more, but not be tight! That will only cause friction. If not correct remove the motor and adjust the bracket. 
-> ![!Important]
+> [!Important]
 > When removing or inserting the motor pulley and belt, always use the technique as above to of releasing the hose clamp and sliding the pulleys simultaneusly in or out. There will be a lot of side force otherwise if you try to force the motor pulley off with the belt tight.
 
 13) Roll the big 56T pulley back and forward, this will help center the motor pulley in the correct spot with the belt centered. Now tighten the motor pulley.
@@ -157,7 +158,8 @@ The picture shows the pulleys and belt halfway inserted.
 ![Pitch pulley inner](images/Pitch/pitch%20axis%20magnet.jpg)
 
 6) Mount the encoder bracket and encoder with the IC facing inwards. Make sure the distance inside for the magnet and IC is about 1.6 mm. The recommended distance is between 0.5 to 3 mm so we aim somewhere between. The magnet face should line up pretty much with the face of the bracket when looking inside, that is one way to ensure the gap. The design when properly assembled should put the magnet correct by itself. If the magnet holder is loose you might have to apply some CA glue to it.  
-> [!Note] The green wire seen is not necessary as the sense direction is controlled by software
+> [!Note] 
+> The green wire seen is *not' needed as the sense direction is controlled by software.
 
 ![Pitch pulley inner](images/Pitch/pitch%20pulley%20encoder.jpg)
 
@@ -183,7 +185,6 @@ The motor mount should be the same distance from the right edge (0.5 mm), but wa
 13) clamp down the belt with the belt clamp and M4 screws. Not much force is neded. Push the clamp down with a finger to make it flat before tightening slightly. 
 
 ![picture 11](images/586192bde3df57644a383aedc942f37b159b3eecdab6fc77582b5a8502e853c4.jpg)  
-
 
 # The Yoke controller
 The yoke handle is printed according to instructions in 3D print. It is assembled using M3 x 6-8 mm socketed screws except for the back plate that is M4 + nuts. The handle uses M3 brass thread inserts of 6 mm (normal length), except for the two inserts under the hat plate, those are 4 mm long.
