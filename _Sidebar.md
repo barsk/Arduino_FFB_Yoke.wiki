@@ -4,7 +4,7 @@
 + [3D Print](3D-Print)
 + [Build-Guide](Build-Guide)
 + [Wiring](Wiring)
-+ [Yoke handle](Yoke-Handle)
++ [Yoke controller](Yoke-Controller)
 + [Firmware](Firmware) 
 + [First run](First-Run)
 + [Calibration](Calibration)
