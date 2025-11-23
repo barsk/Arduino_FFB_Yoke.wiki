@@ -1,4 +1,4 @@
-> [!Important] Make sure you have run through [First Run](First-Run) first.
+> [!Important] You MUST complete the [First Run Procedure](First-Run) before attempting the manual calibration.
 
 ## Manual calibration
 
@@ -7,15 +7,14 @@ A full factory reset of the calibration parameters can be achieved by pushing th
 1) Motor pulls yoke slowly and fully to **LEFT** roll position. When IR endstop is found it gives a short high pitch beep.
 2) Motor pulls yoke slowly and fully to the **RIGHT** roll position. When IR endstop is found it gives a short high pitch beep.
 3) Roll axis centers.
-3) Motor pulls yoke slowly and fully to the **DOWN** pitch position (fully in). When IR endstop is found it gives a short high pitch beep.
-4) Motor pulls yoke slowly and fully to the **UP** pitch position (fully out, towards you ). When IR endstop is found it gives a short high pitch beep.
-5) Pitch axis centers.
-6) Calibration datat is stored in EEPROM.
-7) The default Spring Effect is enabled and the yoke centers with a bit of force. 
-8) Calibration parameters are saved in EEPROM.
+4) Motor pulls yoke slowly and fully to the **DOWN** pitch position (fully in). When IR endstop is found it gives a short high pitch beep.
+5) Motor pulls yoke slowly and fully to the **UP** pitch position (fully out, towards you). When IR endstop is found it gives a short high pitch beep.
+6) Pitch axis centers.
+7) Calibration data is stored in EEPROM.
+8) The default Spring Effect is enabled and the yoke centers with a bit of force.
 
 > [!Note] 
-> if something went wrong above this may cause the yoke to center to the wrong position, usually slamming into an endstop and hang there. You have probably something wrong with the encoder readings. Glitch or wrong wiring? Glitch errors are hard to catch because they occur randomly and is caused by yoke movements. Soldering the connections solves this. Check the [Wiring section](Wiring) for more information.
+> If something went wrong above this may cause the yoke to center to the wrong position, usually slamming into an endstop and hang there. You have probably something wrong with the encoder readings. Glitch or wrong wiring? Glitch errors are hard to catch because they occur randomly and are caused by yoke movements. Soldering the connections solves this. Check the [Wiring section](Wiring) for more information.
 
 If a low pitch (sad) beep is heard and calibration stops, enable Serial Monitor, restart the calibration process with the button and observe the logging, there should be some info on what failed hopefully. Maybe the motors ran in the wrong direction, or power was not on? Carefully investigate each step in the sequence above and see if a specific step failed.
 

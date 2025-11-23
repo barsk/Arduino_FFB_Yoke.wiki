@@ -3,7 +3,7 @@
 The buzzer is used to communicate feedback of the yoke status
 
 * A short high pitch beep - Happy sound. **All is well!**
-    - Used to indicate endstop found during calibratiuon process
+    - Used to indicate end stop found during calibratiuon process
     - When a serial command has been received successfully
 
 * A low pitch, longer beep - Sad sound. **Error!**

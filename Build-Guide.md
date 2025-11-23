@@ -2,21 +2,21 @@
 
 # Bearings and lubrication
 > [!Important]
-> Be careful when handling the MGN12H carriages so the balls don't fall out. This is extremely easy to do if the rails they are mounted on is drawn out. If there is just the slightest misalignment when reinserting the rail, the balls will fly everywhere. Yes, I did that. If you need to pull the rail out for whatever reason, do push the plastic factory support thing in to protect the balls *back to back*, with the carriages and rail laying upside down. If you happen to repeat my mistake or need to replace some balls, pull the rail out upside down super gently and then pack the steel wire frame and balls with grease! That will keep them in place and help replacing missing balls. There should always be a gap in the line of balls of at least one or two balls.
+> Be careful when handling the MGN12H carriages so the balls don't fall out. This is extremely easy to do if the rails they are mounted on are drawn outward. If there is just the slightest misalignment when reinserting the rail, the balls will fly everywhere. Yes, I did that. If you need to pull the rail out for whatever reason, do push the plastic factory support thing in to protect the balls, *back to back*, with the carriages and rail laying upside down. If you happen to repeat my mistake or need to replace some balls, pull the rail out upside down super gently and then pack the steel wire frame and balls with grease! That will keep them in place and help replacing missing balls. There should always be a gap in the line of balls of at least one or two balls.
 
-The carriages comes dry practically without grease. Online guides sometime recommends grease with PTFE or MoS2 additives. These are **not good** for bearings with rolling balls! Instead of rolling, the balls will slide and be grinded flat on one side. 
-A standard NLGI 2 or 1 (1 is lighter) grease is recommended, but the specifics are pretty hard to figure out. I choosed a tube of CRC Multi Grease which is cheap and has precisely the right properties as far as i could figure out. A NLGI 1 type grese might have provided less friction, but it works fine with what I got. Use a syringe with a wide blunt tip to push the grease in. Look for videos on this on YT.
+The carriages come dry practically without grease. Online guides sometimes recommend grease with PTFE or MoS2 additives. These are **not good** for bearings with rolling balls! Instead of rolling, the balls will slide and be grinded flat on one side. 
+A standard NLGI 2 or 1 (1 is lighter) grease is recommended, but the specifics are pretty hard to figure out. I chose a tube of CRC Multi Grease which is cheap and has precisely the right properties as far as I could figure out. A NLGI 1 type grease might have provided less friction, but it works fine with what I got. Use a syringe with a wide blunt tip to push the grease in. Here is a good video on the cleaning and lubrication of the linear guides: https://www.youtube.com/watch?v=VAqJu8tbPJg
 
 > [!Tip]
 > The circular bearings for the pulleys are greased from factory. By gently removing the dust protection on both sides with a sharpie, scalpel or similar one can remove that grease with brake cleaner and compressed air to blow it clean. Then put some light oil in and replace the dust protection and you have some easy rolling bearings!
 
 # Frame assembly preparations
 
-First melt in the M4 brass thread inserts. They should be melted in from the opposite side of this pic (topside). The belt clamp holder (on the left of this pic and already mounted) has two M4 threads to melt in. Also 4 inserts needs to melted in for the bearing clamps. Push the inserts so they are recessed just slightly below the surface, say 0.5 mm.
+First melt in the M4 brass thread inserts. They should be melted in from the opposite side of this pic (topside). The belt clamp holder (on the left of this pic and already mounted) has two M4 threads to melt in. Also 4 inserts need to be melted in for the bearing clamps. Push the inserts so they are recessed just slightly below the surface, say 0.5 mm.
 
 ![Brass threads](images/Frame/frame-bottom-view.jpg)
 
-Attach the two IR sensors to the bottom of the frame, *with wiring attached*, as you will not reach this location easily again other than disassemblig large parts of the yoke. Solder the wires to make sure no glitching can occur. You have two options. Either make the wires long enough to reach the main PCB, or (**highly recommended**) just reach a frame patch panel (perfboard) to make all connections in a central place and keep the frame wires short ant tidy. See the [Wiring](Wiring) section for further information.
+Attach the two IR sensors to the bottom of the frame, *with wiring attached*, as you will not reach this location easily again other than disassembling large parts of the yoke. Solder the wires to make sure no glitching can occur. You have two options. Either make the wires long enough to reach the main PCB, or (**highly recommended**) just reach a frame patch panel (perfboard) to make all connections in a central place and keep the frame wires short and tidy. See the [Wiring](Wiring) section for further information.
 
 ![IR sensors](images/Frame/Frame%20IR%20sensors.jpg)
 ![perfboard](images/Electronics/frame-perfboard.jpg)
@@ -40,43 +40,43 @@ The thickness of the bottom board only matters if you use my casing as-is as tha
 > Not every mount point of the pitch motor mount and pulley *need* to have a screw. I used two screws diagonally on the pulley mount. On the motor mount I used a screw on the position nearest the board corner and one diagonally near the IR sensor. In the other end of the motor only the outer screw near the board edge is needed. Take a look at the pictures below.  
 
 # Mounting frame and rail
-The positioning of the rails is critical as it determines the positioning of all other parts. It is also important to position the rails so they are not skewed or misaligned, which will introduce friction and binding. The rails are mounted using **3 mm holes and screws**. The second hole from each end on the rail is the standard mount point, but the other holes work just as fine. Only two screwss per rail needed. 
+The positioning of the rails is critical as it determines the positioning of all other parts. It is also important to position the rails so they are not skewed or misaligned, which will introduce friction and binding. The rails are mounted using **3 mm holes and screws**. The second hole from each end on the rail is the standard mount point, but the other holes work just as fine. Only two screws per rail needed. 
 
-If you are machining the bottom obard with a CNC router, then you are all set, just secure the rails in those holes and all should be perfect. Otherwise follow the steps:
+If you are machining the bottom board with a CNC router, then you are all set. Just secure the rails in those holes and all should be perfect. Otherwise follow the steps:
 
 1) Mount the **right side rail only** with 2 carriages to the board with screws. Here you can use the **bracket mount method** described below or the **drill template**. 
-2) Lay the left side rail with 2 carriages loosly approximately where it should sit.
+2) Lay the left side rail with 2 carriages loosely approximately where it should sit.
 3) Now attach the frame to all carriages with screws. The right rail which is already mounted *will align the left rail perfectly*.
 4) Make sure the left rail is 28 mm from the front edge, and drill the holes. I suggest using the rail as a drill guide to center the holes perfectly. Just drill through the rail holes.
-5) Now secure the left side rail with screws, and you end up with hopefully two perfectly aligned rails and no binding.
+5) Now secure the left side rail with screws and you end up with hopefully two perfectly aligned rails and no binding.
 
 In case you get it wrong, you may try again as long as there are free holes available.
 
 ### The mount bracket positioning method
-Position the right rail with help of **two** printed rail mount brackets and a clamp wich will help find and hold the perfect position. Make sure the rail front edge (nearest you) is exactly 28 mm from the edge of the board. Drill a 3 mm hole with the rail still in place in hole number two from its top end. Do the same in the number two hole from the back end of the rail. Follow step 4 and 5 above for mounting the frame.
+Position the right rail with help of **two** printed rail mount brackets and a clamp which will help find and hold the perfect position. Make sure the rail front edge (nearest you) is exactly 28 mm from the edge of the board. Drill a 3 mm hole with the rail still in place in hole number two from its top end. Do the same in the number two hole from the back end of the rail. Follow step 4 and 5 above for mounting the frame.
 
 ![picture 0](images/510d47580fe0c8d30b1486cffb5ee2a0f3ec3e035ee0fc3c9bcd161be9fd9731.jpg)  
 
 ### The drill template positioning method
 Print the drawing scale 1:1 and no margins, tape it together with clear tape and verify that it is a correct A3 size. Measure the length of the board and it should be perfectly 400mm otherwise your printer is not printing to scale or is adding margins. Place the drawing on top of your perfectly cut 275x400 mm (wooden) board and fix its position.
 
-Start by placing the **rightmost rail** (the one nearest the pitch belt) according to the drawing on it proper place. Mark where the two holes should be for the rails. Drill the holes with a 3mm drill *through* the rail, using it as a guide. Now secure the rail screws.
+Start by placing the **rightmost rail** (the one nearest the pitch belt) according to the drawing on its proper place. Mark where the two holes should be for the rails. Drill the holes with a 3mm drill *through* the rail, using it as a guide. Now secure the rail screws.
 
-> [!Note] Print from these PDFs and not the image below that is not in scale. For the A3 size you need an A3 capable printer!
+> [!Note] Print from these PDFs and not the image below that is not to scale. For the A3 size you need an A3 capable printer!
 > * [Full size (A3)](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Images/PDF/Drill-template-A3.pdf)
 > * [Split in 2 x A4](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Images/PDF/Drill-template-2xA4.pdf)
 
 ![picture 1](images/9d14379d00597f1616fd5651a0fdb557614d9150ea63c87a51c87124a31c8690.jpg)  
 
-***Hopefully you now have two rails that are perfectly square with each other with no bindning!***
+***Hopefully you now have two rails that are perfectly parallel with each other with no binding!***
 
 ## Mounting other components
-You may mark out the components position by the drill template and that should be fine. This especially goes for the PCB standoffs. For the pitch axis notor and pulley components it is possible to do it in another way describerd below.
+You may mark out the components position by the drill template and that should be fine. This especially goes for the PCB standoffs. For the pitch axis motor and pulley components it is possible to do it in another way described below.
 
 The main PCB standoff is secured by having two diagonally placed longer wood screws in any of the holes go through the standoff into the board below. The other standoff pillars are used with some shorter M3 screws to just hold the PCBs. 
 
 > [!Tip]
-> It is not necessary to use all the screw holes for the frame to its carriages. The main ones are the ones from the inside corner to the diagonally opposite, plus one extra. So in general I have 2 or 3 except for the carriage nearast the motor mount where I use all 4 holes for extra stability.<br>
+> It is not necessary to use all the screw holes for the frame to its carriages. The main ones are the ones from the inside corner to the diagonally opposite, plus one extra. So in general I have 2 or 3 except for the carriage nearest the motor mount where I use all 4 holes for extra stability.<br>
 > Not every corner in the PCBs needs a screw. Just make sure they sit securely.
 
 If something went wrong you can repeat the process as you have a number of rail holes to mount through. Only two screws are necessary to hold the rail.
@@ -93,9 +93,9 @@ If something went wrong you can repeat the process as you have a number of rail 
 4) Assemble the 56T pulley assembly with 4 M3x30 socketed hex screws, length can vary 25-35 mm. Glue in the (black) bumper pieces<br>
 ![picture 4](images/2d6038664b8cd2816bdd2b4f51d498c93d1292bc155542245d6c2a8d0bf39888.jpg)     
 
-5) Prepare the yoke carbon fiber tube for the cabling. Drill a 8 mm slotted hole 20 mm long and 20 mm from the end.<br>
+5) Prepare the yoke carbon fiber tube for the cabling.  If you have a mill, mill an 8mm slot 20mm long, 20mm from the end of the tube.  If you do not have the use of a mill, you can proceed as follows to drill a 8 mm slotted hole 20 mm long and 20 mm from the end.<br>
 ![picture 5](images/8bc11cc8ba5a2257426f87a20a188fd12ea5a2addd0ee06b69ac4cd851502973.jpg)<br>
-Use a smaller diameter (ca 3 mm) drill first to make some "pilot" holes and then the 8 mm. Drill with high speed and push gently.  Be carful with the carbon dust and use breathing protection, as it is unhealthy to breathe in. Pull the drill while at speed front and back to smooth out the slot, or use a file. 
+Use a smaller diameter (ca 3 mm) drill first to make some "pilot" holes and then the 8 mm. Drill with high speed and push gently.  Be careful with the carbon dust and use breathing protection, as it is unhealthy to breathe in. Pull the drill while at speed front and back to smooth out the slot, or use a file. 
 
 6) Insert the 4 mm diametrically magnetized magnet to the roll axis magnet mount. Insert the mount into the 25 mm carbon fiber tube. If loose, add a few drops of CA superglue to it. Make sure the magnet is perfectly centered.
 
@@ -109,30 +109,30 @@ Use a smaller diameter (ca 3 mm) drill first to make some "pilot" holes and then
     >
     > [!Tip]
     > Use a 120 sandpaper to *gently* rub the tube surface to make it more abrasive, especially where the clamps are. Do not sand so much that it alters the diameter. Also *gently* sand the inner side of the frame clamp and the 56T pulley. Be careful to NOT sand the tube that extends in front of the 56T pulley as we want that nice and shiny!<br>
-Another solution is to use a **mount paste for carbon components on bikes** that contains small abrasive particles. This paste makes it possible to mount precious carbon handlebars and such with much less torque than what would otherwise be needed, as those lightweight parts are very easy to break. 
+Another solution is to use a **mount paste for carbon components on bikes** (also known as "Carbon Fiber Anti-Slip Agent" or "Fiber Grip") that contains small abrasive particles. This paste makes it possible to mount precious carbon handlebars and such with much less torque than what would otherwise be needed, as those lightweight parts are very easy to break. 
 
 8) Position the bearings into their seats and you should have it like this.
 ![picture 6](images/ed84af145ae6375dfaf87cd58e8557a3ef4198d642e190bdb98aa22e497e44e3.jpg)  
 
 9) Position the rear end of the tube so that the tube ending is flush with the bearing, as in the picture. Don't fix the inner frame clamp yet. 
 
-10) Attach the bearing clamps and the rear encoder bracket with the encoder module. Check that the gap between magnet and encoder chip is about 1.6 mm (the range 0.5 - 3.0 mm, so we aim for middle of that). This means the face of the magnet will be flush with the face of the encoder bracket or just sligthly below it. You can check the gap with a feeler gauge to be sure, but eyeballing it is generally sufficient.<br><br>
+10) Attach the bearing clamps and the rear encoder bracket with the encoder module. Check that the gap between magnet and encoder chip is about 1.6 mm (the range 0.5 - 3.0 mm, so we aim for middle of that). This means the face of the magnet will be flush with the face of the encoder bracket or just slightly below it. You can check the gap with a feeler gauge to be sure, but eyeballing it is generally sufficient.<br><br>
 ![picture 7](images/36847a16ccaa6b2afdf6cc4d4a318b6464b0d075c9181d71e61fe88814e0afda.jpg)  
 
-11) Push the frame clamp agains the front bearing and secure the inner frame clamp with a M4 screw and nut. Tighten it well! Slippage here will cause slop in pitch travel, and will compromise the accuracy of the roll encoder as it affects the magnet gap.
+11) Push the frame clamp against the front bearing and secure the inner frame clamp with a M4 screw and nut. Tighten it well! Slippage here will cause slop in pitch travel, and will compromise the accuracy of the roll encoder as it affects the magnet gap.
 
 12) Put the 12T motor pulley into the belt and *simultaneously push both the motor pulley and 56T pulley in *tight* with the frame*. You will now see if the belt tension is right. It should take up the slack and just a bit more, but not be tight! That will only cause friction. If not correct remove the motor and adjust the bracket. 
 > [!Important]
-> When removing or inserting the motor pulley and belt, always use the technique as above of releasing the hose clamp and sliding the two pulleys *simultaneusly* in or out. There will be a lot of side force otherwise if you try to force the motor pulley off with the belt tight.
+> When removing or inserting the motor pulley and belt, always use the technique as above of releasing the hose clamp and sliding the two pulleys *simultaneously* in or out. There will be a lot of side force otherwise if you try to force the motor pulley off with the belt tight.
 
-13) Roll the big 56T pulley back and forward, this will help center the motor pulley in the correct spot with the belt centered. Now tighten the motor pulley.
+13) Roll the big 56T pulley back and forth.  This will help center the motor pulley in the correct spot with the belt centered. Now tighten the motor pulley.
 
-14) Make sure the 56T pulley is fully tight to the spacer and bearing and the centering marker aligned with the tube slotted hole. Now secure the 56T pulley *tightly* with the tube hose clamp. Just any tube hosing may not work here, we need one that clamps really tight. You can start with some moderate torque, but likely you will encounter some slipping when testing and need to come back and tighen further. The carbon fibre tube can take surprisingly high loads here, but do take it step by step to be sure.<br>*Note that slippage here may also affect the magnet gap!* <br><br>
+14) Make sure the 56T pulley is fully tight to the spacer and bearing and that the centering marker is aligned with the slotted hole in the tube. Now secure the 56T pulley *tightly* with the tube hose clamp (of the type specified in the parts list and shown in the picture below. Just any hose clamp may not work here. We need one that clamps really tightly and evenly). You can start with some moderate torque, but likely you will encounter some slipping when testing and need to come back and tighten further. The carbon fiber tube can take surprisingly high loads here, but do take it step by step to be sure.<br>*Note that slippage here may also affect the magnet gap!* <br><br>
 The picture shows the pulleys and belt halfway inserted.
 ![pulley insertion](images/Frame/remove%20pulleys%20and%20belt.jpg)
 
 15) Assemble the remaining bits
-    * Glue the TPU bumper parts to the belt clamp bottom piece.<vb>
+    * Glue the TPU bumper parts to the belt clamp bottom piece.
     ![bumpers](images/Frame/bumpers.jpg)
     * The two belt clamp pieces are assembled with two M4 x 15-20 mm screws and then attached to the frame wall with M4 x 15 screws and nuts.
     * Attach the chain link anchor part to the top of the frame. Note that you can have it in just one screw and positioned on the side. I found that it was less of an obstacle for the yoke cable that way.<br><br>
@@ -149,7 +149,7 @@ The picture shows the pulleys and belt halfway inserted.
 
 3) Insert the magnet from the AS5600 module package. There should be a diametrically magnetized magnet in the package 4 mm in diameter.
 
-4) Insert the bearings into their seating without to much force. If they are forced they may bind.
+4) Insert the bearings into their seating without too much force. If they are forced they may bind.
 
 5) Now assemble the sides with the pulley, magnet facing inside, and do NOT forget to also insert the 800 mm belt! 
 
@@ -159,7 +159,7 @@ The picture shows the pulleys and belt halfway inserted.
 
 6) Mount the encoder bracket and encoder with the IC facing inwards. Make sure the distance inside for the magnet and IC is about 1.6 mm. The recommended distance is between 0.5 to 3 mm so we aim somewhere between. The magnet face should line up pretty much with the face of the bracket when looking inside, that is one way to ensure the gap. The design when properly assembled should put the magnet correct by itself. If the magnet holder is loose you might have to apply some CA glue to it.  
 > [!Note] 
-> The green wire seen is *not' needed as the sense direction is controlled by software.
+> The green wire seen is *not* needed as the sense direction is controlled by software.
 
 ![Pitch pulley inner](images/Pitch/pitch%20pulley%20encoder.jpg)
 
@@ -173,16 +173,16 @@ The motor mount should be the same distance from the right edge (0.5 mm), but wa
 1) Melt in the M4 threads for the motor bracket as seen in the image above. 
 2) Mount the planetary gear motor bracket with M4 screws.
 3) Mount the IR sensor with m3 screws
-4) Make sure the 775 motor axle is the right length. The listed motor in the parts list has a axle 5 mm too long. If this is the case for you, I suggest cutting it with a saw or a dremel. Wrap some tape around the motor first to not get metal shavings inside. Press the motor gear (pinion) onto the motor axle. 
-5) Assemble the motor with the planetary gear by unscrewing the planetary gear screws. Pay attention to not loose the internal gears. Remove the top lid and screw that to the motor.
+4) Make sure the 775 motor axle is the right length. The listed motor in the parts list has an axle 5 mm too long. If this is the case for you, I suggest cutting it with a saw or a dremel. Wrap some tape around the motor first to not get metal shavings inside. Press the motor gear (pinion) onto the motor axle. 
+5) Assemble the motor with the planetary gear by unscrewing the planetary gear screws. Pay attention to not lose the internal gears. Remove the top lid and screw that to the motor.
 6) Reinsert the planetary gear screws and tighten.
 7) Put the heat sink on the motor. Be careful to not move the outer thin metal casing of the motor (it is the motor magnet!). 
 8) Put the motor mount to its position, but do not mount screws yet.
 9) Mount the motor on the motor mount.
-10) Put the 30T metal pulley in the belt and then on to the motor axis.
+10) Put the 30T metal pulley in the belt and then onto the motor axle.
 11) Tighten the belt some, but not much. It should take out the slack and just a little bit more. Too much just adds friction! 
 12) Tighten the screws.
-13) clamp down the belt with the belt clamp and M4 screws. Not much force is neded. Push the clamp down with a finger to make it flat before tightening slightly. 
+13) Clamp down the belt with the belt clamp and M4 screws. Not much force is needed. Push the clamp down with a finger to make it flat before tightening slightly. 
 
 ![picture 11](images/586192bde3df57644a383aedc942f37b159b3eecdab6fc77582b5a8502e853c4.jpg)  
 
@@ -212,11 +212,11 @@ Assembly steps:
 4) Mount the USB connector
 5) Pull the 24V cable though the rear panel hole and secure it on the inside. The simplest solution is a zip tie next to the hole which will stop any yanking on the cable.
 6) Mount the desk clamps if wanted, described [below](#desk-clamps).
-6) Pull the casing over and **first mount the front and rear panel with countershrunk m3 screws**.
-7) Make shure the casing sits centered front-back and mark out the side holes. Pre-drill and screw in (wood) screws.
+7) Pull the casing over and **first mount the front and rear panel with countershrunk m3 screws**.
+8) Make sure the casing sits centered front-back and mark out the side holes. Pre-drill and screw in (wood) screws.
 
 ## Desk clamps
-There are a pair of clamps designed to hold the yoke to the desk if you are not mounting more permanantly. These clamps are to be printed in PETG with strong settings, maybe a bit over the general settings. There is a 69 mm long hole from top to bottom that is meant for a long 4 mm wood or construction type screw to be screwed in fully. This will strengthen the design considerably and make it almost unbreakable! I have had the clamps tensioned pretty strongly and it has never broken, keeping the yoke securely in place even through the toughest FFB tests. Secure the clamps in the cutouts of the front panel with a screw in it upper "lip".
+There are a pair of clamps designed to hold the yoke to the desk if you are not mounting more permanently. These clamps are to be printed in PETG with strong settings, maybe a bit over the general settings. There is a 69 mm long hole from top to bottom that is meant for a long 4 mm wood or construction type screw to be screwed in fully. This will strengthen the design considerably and make it almost unbreakable! I have had the clamps tensioned pretty strongly and it has never broken, keeping the yoke securely in place even through the toughest FFB tests. Secure the clamps in the cutouts of the front panel with a screw in its upper "lip".
 
 ![picture 10](images/e414f7e3e95e428956a39614b012468f01188c8eaa5a3cbeef937696cf4d5a10.jpg)  
 
