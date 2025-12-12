@@ -80,7 +80,7 @@ For the main cable through the yoke tube I would recommend using a connector. A 
 ![Yoke connector](images/Electronics/yoke-pcb-connector.jpg)
 
 ## Wiring the yoke buttons
-Please refer to the [Yoke handle section](Yoke-Handle) for wiring instructions.
+Please refer to the [Yoke Controller section](Yoke-Controller) for wiring instructions.
 
 
 # Gagagu Order Process
