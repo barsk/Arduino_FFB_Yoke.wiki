@@ -1,39 +1,68 @@
 > [!Note]
-> Until new circuit boards are released, the SimInvent FFB Yoke can use the circuit boards of the original Gagagu 2.0 system with some simple modifications of the main PCB.  We do not install the 74165N chip or the ROLL_ENC connector.  Instead, there are jumpers to be used be placed between some of the pads of the 74165N footprint and from some of the 74165N pads to the ROLL_ENC connector pads.  This hotwires or re-purposes some of the connector inputs directly to the GPIO pins.   This has three advantages. The code gets less complex without handling a mux, we save some bytes in the Flash ROM for other software features and we improve the speed of the code.
->
->The Yoke PCB is used exactly as in the original project. Note that the ordering process below from Gagagu implies that the SMD (surface mount) components are mounted *by the factory*. This is recommended if you don't happen to have a good soldering knowledge with super small 0603 resistors and ICs. If you want to solder the Yoke board SMD components yourself lookup the Yoke PCB section of the [Parts List](Parts-List#pcb)
->
-> The ordering process part of this page is from the original Gagagu repo. [An updated schematic](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA/Schematic_FFB_Arduino_Yoke_2.1_ProMicro.pdf) for the Main PCB replaces the old where the 74HC165N through-hole component *must* be left out on the Main PCB. Also the TCA9548 I2C module uses the SDA and SCL pins which used to be pitch encoder connector input. *The roll encoder connector is unused*, except for the VCC and GND pins used for power to the pitch encoder.
-
-*In a coming release the main PCB board will be updated with a new optimized design that also integrates the TCA9548 chip!*
-
-# Schematics
-
-See all EasyEDA Schematic and Gerber files [here](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/EasyEDA)
-
+> 
+> This section is based on the *new* circuit boards graciously contributed by **@PeteDDD**. These feature a new optimized design and also integrates the TCA9548 chip onboard and panel header with . 
+> 
+>Please refer to the [*old* Electronics section](Electronics_old) if you have the old v2.0 Gagagu version of the circuit boards.
 
 # Main PCB
-![Main PCB](images/Electronics/Arduino_Yoke_2.0_ProMicro_Breadboard.svg)
 
-The required jumper wires are placed like this...  (colors do not matter)
-![Main board with jumpers](images/Electronics/main-pcb-with%20jumpers.jpg)
+Schematics in [PDF](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/SimInvent_PCBs/Main_Board/SimInvent_FFB_Yoke_Main_Board%20V2.pdf) and [SVG](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/SimInvent_PCBs/Main_Board/SimInvent_FFB_Yoke_Main_Board%20V2.svg) formats.
 
-The microcontroller can be soldered with pin headers directly to the board, I would however recommend for easy removal of the microcontroller using female pin headers or, as in picture, a socket.
+Full KiCad project files [here](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/SimInvent_PCBs/Main_Board/).
 
-As can be seen from my example, a mix of different connectors has been used. You can even solder directly to the board but I do not recommend that since cables can sometimes break (with moving parts) and being able to easily replace them is nice. The drawback of using screw terminals is that wires can become loose. And keeping track of which wires goes in what terminal can be challenging.  (Our next revision of the board will use JST-XH connectors which mate positively and are very reliable).
+![Main PCB](images/Electronics/Bare_Boards/SimInvent_FFB_Yoke_Main_Board_green_on_white.jpg)
 
-The rest of the components are placed and soldered. The LED (not required) is placed with the flat side and short leg to GND. The buzzer also must have the correct leg to ground (The positive terminal of the buzzer is normally marked with a '+'). The PCB has a pretty narrow pitch for the component, but it is fine to bend the legs a bit to make it fit. I used an Arduino buzzer module. There are many options as long as it is 5V and a passive model.
-The transistor is placed according to the layout indications.
+## SMD and through-hole footprints
+The board carries both through-hole and SMD footprints for all the resistors and capacitors, use one of these options depending on your preference.
 
-## Microcontroller reset button
-The boot loader in the Arduino Pro Micro has been a bit iffy at times when uploading the firmware. It will simply not work sometimes. However, if the microcontroller's RESET and GND pins are **connected together 2 times within 8 seconds** the bootloader will initialize and the upload works every time! In fact, I think this may be the cause of several stories of "bricked" microcontrollers. (The root cause may be that we have the Serial port running which blocks the bootloader process, but in any case, this is how you fix that uploading issue if you encounter it). 
+SMD components<br>
+![smd build](images/Electronics/SMD_3D_PCB/SimInvent_FFB_Yoke_SMD_Build_PCB_Top_View.jpg)
 
-If this happens, just solder a wire to the RST and GND pins of the Micro Pro with a button. For this I have an extra hole in the back of the casing where the Reset button goes.
-![Reset button](images/Electronics/reset-button.jpg)
+Through-hole components, with TCA9548 module<br>
+![smd build](images/Electronics/THT_3D_PCB/SimInvent_FFB_Yoke_THT_Build_PCB_Top_View.jpg)
+![smd build](images/Electronics/THT_3D_PCB/SimInvent_FFB_Yoke_THT_Build_PCB_Front_Angle_View.jpg)<br>
+
+
+## Connectors
+A number of different connectors can been used. Pin headers, screw terminals or JST XH headers that has a keyed orientation and is reliable (recommended). Any type of header with a pin pitch of 2.54 can be used. You can even solder directly to the board but it is not recommend since wires can sometimes break from repeated bendings and being able to easily replace them is nice. The drawback of using screw terminals is that wires can become loose. And keeping track of which wires goes in what terminal can be challenging.
+
+## Panel header
+The panel header connects to the following:
+
+* Power on LED (5V)
+* An "error" LED. It is connected in parallel to the buzzer and has the same signalling as the buzzer. The buzzer is used for signalling both positive and negative feedback with the pitch (frequency) of the sound and the LED cannot fully convey that, so it is recommended that a buzzer is used.
+* Calibration button
+* Reset button. The boot loader in the Arduino Pro Micro has been a bit iffy at times when uploading the firmware. This might be because the processor is busy sending data on the USB serial port all the time. However, if the microcontroller is resetted **2 times within 8 seconds** the bootloader will initialize and the upload works every time.
+
+> [!Note]
+> Minus pin to the "flat side" of the LED.
+
+## Buzzer
+The buzzer must have the correct leg to ground (The positive terminal of the buzzer is normally marked with a '+'). The PCB has two footprint pitches (5 and 6.6 mm) for the buzzer, but it is fine to bend the legs a bit to make it fit. I used an Arduino buzzer module. There are many options as long as it is 5V and a passive model.
+
+The buzzer has an jumper header to enable or disable the buzzer, if one wants to rely on the LED only. The default setup is to have the buzzer always enabled, and the LED is entirely optional.
+
+There is also a trimpot that can be used to control the volume of the buzzer. Default is to set full volume.
+
+## Sparkfun Pro Micro microcontroller
+The microcontroller can be soldered to the board directly, but it is recommended to use female pin headers or a socket so it can be removed if faulty.
+
+## TCA9458 I2C multiplexer
+The PCB has two options for the TCA9548 I2C multiplexer chip:
+
+* Using a commonly available TCA9548 I2C module and soldering the module directly on the board
+* Soldering the surface mounted TCA9548 IC to the U1 position on the board. This option is to be used also if the board is orderered with components placed and mounted by the factory.
+
+# Roll Patch Panel
+The roll patch panel serves to centrally connect all the wiring from the Left and Right IR sensors and the roll encoder of the Frame. A common cable is then routed via the cable chain to the main PCB.
+
+![roll patch panel](images/Electronics/Roll_Patch_Panel_3D.jpg)
+
+This is documented further in the [Wiring section](Wiring.md#frame-patch-panel)
 
 # Yoke PCB
 
-The PCB (if soldering yourself) places the 16 0603 size 10K resistors on their places. The two 74HC165D smd type ICs are placed accordingly. 
+If soldering yourself, places the 16 pcs of 0603 size 10K resistors on their positions. The two 74HC165D smd type ICs are placed accordingly.  
 ![Yoke board](images/Electronics/yoke-board-soldered.jpg)
 
 > [!Note]
@@ -43,7 +72,7 @@ I soldered the wires from the yoke buttons directly, but consider using connecto
 ![Yoke connector](images/Electronics/yoke-board-wiring.jpg)
 
 ## Main cable connector
-For the main cable through the yoke tube I would recommend using a connector. A standard pin header (dupont) variant works fine here.
+For the main cable through the yoke tube I would recommend using a connector. A standard pin header (dupont) variant works fine here, JST XH is another option.
 
 > [!Tip]
 > Make the slotted hole in the yoke tube where the cable exits just large enough so you can slide this connector through for easy maintenance when needed.
@@ -51,53 +80,8 @@ For the main cable through the yoke tube I would recommend using a connector. A 
 ![Yoke connector](images/Electronics/yoke-pcb-connector.jpg)
 
 ## Wiring the yoke buttons
-Please refer to the [Yoke handle section](Yoke-Handle) for how to wire everything!
+Please refer to the [Yoke handle section](Yoke-Handle) for wiring instructions.
 
 
 # Gagagu Order Process
-I have ordered my board on [JLCPCB](https://jlcpcb.com/) but you can order your PCBs from where you want. The main board was ordered without assembly, only the yoke board is partially assembled, only smd parts (resistors and ICs).
-
-Sign into the site and click "order now". Add the gerber file Gerber_FFB_Arduino_Yoke_2.0_ProMicro_PCB.zip from this GitHub repository to it.
-![](images/PCB_Order/Order_01.png)
-
-The file will be uploaded.
-![](images/PCB_Order/Order_02.png)
-
-I prefer to use blue boards so I had switched to blue. You can use every color you want.
-![](images/PCB_Order/Order_03.png)
-
-Click "SAVE TO CARD" to add this board to the basket.
-![](images/PCB_Order/Order_04.png)
-
-Upload the "Gerber_FFB_Arduino_Yoke_2.0_YokeBoard_PCB.zip" file for the YokeBoard to a new order and switch to blue color (if you like).
-![](images/PCB_Order/Order_05.png)
-
-Enable "PCB Assembly"
-![](images/PCB_Order/Order_06.png)
-
-Leave all settings as they are and click to "NEXT".
-![](images/PCB_Order/Order_07.png)
-
-A board preview is shown. Click to "NEXT".
-![](images/PCB_Order/Order_08.png)
-
-Add (upload) the Bom File "BOM_FFB_Arduino_Yoke_2.0_YokeBoard.csv"
-![](images/PCB_Order/Order_09.png)
-
-Add (upload) the CPL file "PickAndPlace_PCB_FFB_Arduino_Yoke_2.0"
-![](images/PCB_Order/Order_10.png)
-
-Click to "Process BOM & CPL"
-![](images/PCB_Order/Order_11.png)
-
-All added parts are shown. These are only the IC's and Resistors. Click to "NEXT"
-![](images/PCB_Order/Order_12.png)
-
-A preview will be shown. Click to "NEXT"
-![](images/PCB_Order/Order_13.png)
-
-You have to add a product description. I have chosen "other" and "hobby". Click to "SAVE TO CARD".
-![](images/PCB_Order/Order_14.png)
-
-Finish. The rest, payment and delivery is up to you and depends on your favorites and country.
-![](images/PCB_Order/Order_15.png)
+Gagagu has made a [detailed documentation of the ordering process](Electronics_old.md#gagagu-order-process) of PCBs and mounted components in the older version of the Electronics guide. This can be used as a guideline as how to order, but keep in mind that the new boards has different BOMs.

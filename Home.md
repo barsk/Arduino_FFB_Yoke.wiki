@@ -1,6 +1,6 @@
 
 # SimInvent FFB Yoke
-This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/gagagu/Arduino_FFB_Yoke). The goals of this fork was to add new features, achieve a smaller footprint, use cheaper and more accurate AS5600 magnetic encoders and maximize pitch travel distance.
+This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/gagagu/Arduino_FFB_Yoke). The goals of this fork was to add new features, achieve a smaller footprint, use cheaper and more accurate AS5600 magnetic encoders and maximize pitch travel distance. As a result, this project now features a total redesign of both hardware and software.
 
 ![picture 1](images/21169ba33b6bae37ba7570adfea2a07dccb77aa5b262574a68d43f0db6b112ef.jpg)  
 
@@ -9,11 +9,12 @@ This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/g
 ## Table of contents
 
 * 3D printed parts:
-    * In the CAD folder of this repo
+    * In the [CAD folder](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/CAD)
     * thingiverse.com (todo)
     * printables.com (todo)
 + [Parts-List](Parts-List)
-+ [Electronics](Electronics)
++ [Electronics (New)](Electronics)
++ [Electronics (Old Gagau v2.0 PCB)](Electronics_old)
 + [3D Print](3D-Print)
 + [Build-Guide](Build-Guide)
 + [Wiring](Wiring)

@@ -1,6 +1,7 @@
 ### [Home](https://github.com/barsk/Arduino_FFB_Yoke/wiki/Home)
 + [Parts-List](Parts-List)
-+ [Electronics](Electronics)
++ [Electronics (New)](Electronics)
++ [Electronics (Old Gagau v2.0 PCB)](Electronics_old)
 + [3D Print](3D-Print)
 + [Build-Guide](Build-Guide)
 + [Wiring](Wiring)

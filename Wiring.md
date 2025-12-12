@@ -1,6 +1,14 @@
-![Wiring sketch](images/Electronics/Wiring-sketch_bb.jpg)
-
 ***Read the [general wiring guidelines](#general-wiring-guidelines) below first.***
+
+# New SimInvent PCBs wiring schematics
+This wiring schematics is to be used with the new SimInvent PCBs.
+
+![Wiring sketch](images/Electronics/Wiring_Diagram/SimInvent_FFB_Yoke_Wiring_Diagram.jpg)
+
+# Old Gagagu PCBs wiring schematics
+This wiring schematics is to be used with the Gagagu's older v2.0 PCBs. Use this if you have the older PCBs already. Not recommended for new builds.
+
+![Wiring sketch](images/Electronics/Wiring-sketch_bb.jpg)
 
 > [!IMPORTANT]
 > Some connections are not recommended to use connectors on at all. These include the AS5600 modules (encoders) and the IR endstop sensors inside the bottom of the frame (the two up/down sensors on the pitch axes are fine and can be used with standard dupont pin headers). Any glitches on these wires can cause the microcontroller to "crash" and send random impulses to the motors making the yoke "go wild". Or the encoders zero point can be reset with similar results. Just solder these wires directly to the pin or the connector hole! If using a standard hookup connector wire just lift the tab on the housing with a knife or small screwdriver, stick the bare metal part on the pin and solder. Use shrink tube to insulate.
@@ -11,16 +19,20 @@ The roll axis IR endstop sensors require three hookup wires each between the mai
 
 ![frame IR sensors](images/Frame/IR%20sensors%20soldering.jpg)
 
-
 ## Frame patch panel
+The roll patch panel serves to centrally connect all the wiring from the Left and Right IR sensors and the roll encoder of the Frame. A common cable is then routed via the cable chain to the main PCB. The advantages with using the patch panel is that all cables from the frame modules are easily connected at a central point which is mechanically stable, reducing the risk of the wires breaking over time by being constantly bent by motion.
 
-All wiring from the frame component is recommended to be routed to a simple patch panel made from a perfboard with headers and from there in a suitable cable to the main PCB. This will (probably) require crimping tools and pin header (dupont) connectors (see general guidelines below). You could also solder the wires directly to the boards, but this makes maintenance harder. The advantages with using the perfboard is that all cables from the frame modules are easily connected at a central point which is mechanically stable, reducing the risk of the wires breaking over time by being constantly bent by motion.
+*This can be achieved by using the dedicated PCB or making your own perfboard solution.*
 
-A (better) alternative to the proposed pin header (dupont) connectors are JST XH connectors with 2.54 (0.1") spacing. These need to be spaced out a bit more as they are larger, but the layout as below can still be used. That said, I used simple pin headers here, worked great and you can use ready-made breadboard type hookup wires.
+### PCB variant
+![roll patch panel](images/Electronics/Roll_Patch_Panel_3D.jpg)
+
+### Perfboard variant
+Pin headers was used and you can use ready-made breadboard type hookup wires. JST XH headers is another great option.
 
 ![perfboard](images/top%20view.jpg)
 
-The perfboard is made by stacking a number of pin headers together. The top header is a 6 pin header with cabling to the main PCB, and the ones below are 3 and 2 pin headers for all of the frame connections.
+The perfboard is made by stacking a number of pin headers close to each other. The top header is a 6 pin header with cabling to the main PCB, and the ones below are 3 and 2 pin headers for all of the frame connections.
 
 ![perfboard](images/Electronics/frame-pcb-fritzing.jpg)
 
