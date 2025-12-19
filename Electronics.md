@@ -1,8 +1,9 @@
 > [!Note]
-> 
+> ***The new SimInvent PCBs has not been checked and verified yet! We are awaiting delivery of the boards.***
+>
 > This section is based on the *new* circuit boards graciously contributed by **@PeteDDD**. These feature a new optimized design and also integrates the TCA9548 chip as well as having both SMD and through-hole footprints giving the option to use either one. 
 > 
->Please refer to the [*old* Electronics section](Electronics_old) if you have the old v2.0 Gagagu version of the circuit boards.
+> Please refer to the [*old* Electronics section](Electronics_old) if you have the old v2.0 Gagagu version of the circuit boards.
 
 # Main PCB
 
