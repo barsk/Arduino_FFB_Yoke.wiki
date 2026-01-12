@@ -52,7 +52,7 @@ Connect the wires from both IR sensors as well as SD, SL and power connectors fo
 The encoder modules use I2C which requires two data wires, SD and SC for communication. As the Pro Micro microcontroller only has one I2C port, and the "address" of the AS5600 chips cannot be changed we need the TCA9548 module to do the switching between those encoders.
 
 > [!Note]
-> By default, the module works on 3.3V (both power supply and signals). ***The resistor R1 needs to be removed (desoldered) to operate the module at 5V!*** 
+> By default, the module works on 3.3V (both power supply and signals). ***The resistor R1 needs to be removed (desoldered) to operate the module at 5V!***<br>
 ![AS5600 module](images/Electronics/as5600-magnetic-angle-sensor-encoder-module-600x600.jpg)
 
 ## 24V Wiring
