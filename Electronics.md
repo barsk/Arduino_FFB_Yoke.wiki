@@ -1,5 +1,6 @@
 > [!Note]
-> ***The new SimInvent PCBs has not been checked and verified yet! We are awaiting delivery of the boards.***
+> ***The first version of the new SimInvent PCBs has errors. The headers are a bit to narrow to fit the Pro Micro module, it could work by bending the legs a bit. Also the Yoke PCB has the headers to close to each other to fit JST XH headers. Standard DuPont pin headers works fine though.<br>
+These errors will be fixed in the next PCB version. ***
 >
 > This section is based on the *new* circuit boards graciously contributed by **@PeteDDD**. These feature a new optimized design and also integrates the TCA9548 chip as well as having both SMD and through-hole footprints giving the option to use either one. 
 > 
@@ -54,8 +55,12 @@ The PCB has two options for the TCA9548 I2C multiplexer chip:
 * Using a commonly available TCA9548 I2C module and soldering the module directly on the board
 * Soldering the surface mounted TCA9548 IC to the U1 position on the board. This option is to be used also if the board is orderered with components placed and mounted by the factory.
 
+# AS5600 magnetic encoder module
+Please note that the R1 resistor need to be desoldered in order for the module to work with 5V. 
+https://www.tinytronics.nl/en/sensors/magnetic-field/as5600-magnetic-angle-sensor-encoder-module  
+
 # Roll Patch Panel
-The roll patch panel serves to centrally connect all the wiring from the Left and Right IR sensors and the roll encoder of the Frame. A common cable is then routed via the cable chain to the main PCB.
+The roll patch panel serves to centrally connect all the wiring from the Left and Right IR sensors and the roll encoder of the frame. A common cable is then routed via the cable chain to the main PCB.
 
 ![roll patch panel](images/Electronics/Roll_Patch_Panel_3D.jpg)
 
