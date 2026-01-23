@@ -69,8 +69,8 @@ For all 24V cables I used 1.5 $mm^2$ (16 AWG) RKUB PVC-insulated, low voltage ca
 ### Motor power wiring
 The motors are powered from the BTS7960 motor drivers. 
 
-* Run a 1.5 $mm^2$ (16 AWG) cable from the **M+** and **M-** to the 24V power supply **plus** and **minus** poles respectively. Take care not to reverse polarity as the motors will inverse direction. Route these cables far away from the Arduino 5V system (see pictures). 
-* Run a 1.5 $mm^2$ (16 AWG) cable from the **B+** and **B-** to the motors soldering tabs. One of the soldering tabs is near a red dot marker which identifies the plus pole that mates with **B+**. **B-** goes to the other tab. Take care not to reverse polarity. 
+* Run a 1.5 $mm^2$ (16 AWG) cable from the **B+** and **B-** to the 24V power supply **plus** and **minus** poles respectively. Take care not to reverse polarity as the motors will inverse direction. Route these cables far away from the Arduino 5V system (see pictures). 
+* Run a 1.5 $mm^2$ (16 AWG) cable from the **M+** and **M-** to the motors soldering tabs. One of the soldering tabs is near a red dot marker which identifies the plus pole that mates with **M+**. **M-** goes to the other tab. Take care not to reverse polarity. 
 
 ### Wiring 24V to Power Supply
 The termination of the 24V cables to the 24V power supply is done with banana connectors. XT60 connectors is a very good or even better alternative. Make sure to have female plugs on the supply casing and male plugs on the wire coming from the yoke! Make the 24V motor cable to the power supply long enough, I have it at around 70 cm in length.
