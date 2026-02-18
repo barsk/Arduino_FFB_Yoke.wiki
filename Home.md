@@ -1,5 +1,9 @@
 
 # SimInvent FFB Yoke
+> [!Note]
+> A bug has been fixed in the firmware for the initial run when EEPROM values has not yet been set caused pitch and roll axis to get force settings switched, i.e the pitch axis got 80% power which is too strong! About 50% on pitch and 80% on roll is the intended default. *Make sure you get the latest version of the source code!*
+> The speed limiter functionality is also disabled as it can cause interference problems and processor crash, which can cause the motors to run with full power! It can be re-enabled in define.h line 142 when the yoke is confirmed to run without problems. Take care if you enable this!
+
 This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/gagagu/Arduino_FFB_Yoke). The goals of this fork was to add new features, achieve a smaller footprint, use cheaper and more accurate AS5600 magnetic encoders and maximize pitch travel distance. As a result, this project now features a total redesign of both hardware and software.
 
 ![picture 1](images/21169ba33b6bae37ba7570adfea2a07dccb77aa5b262574a68d43f0db6b112ef.jpg)  
