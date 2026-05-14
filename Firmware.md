@@ -1,7 +1,6 @@
 The microcontroller has to be a SparkFun Micro Pro or a clone which works just as well. It has to be the 5V, 16 MHz version! The firmware is compiled and uploaded by using a programming IDE (Integrated Development Environment). There are two options:
 
-1) **Microsoft Visual Studio Code** with the **PlatformIO** extension. VS Code can be downloaded and used free of charge. Visual Studio Code with PlatformIO extension has been used under the development of this fork and provides a much more helpful interface and functionality than Arduino IDE. However, VS Code has a steep learning curve and if the intention is to just compile the firmware code and upload to the yoke, then I would suggest using Arduino IDE.
-
+1) **Microsoft Visual Studio Code** with the **PlatformIO** extension. VS Code can be downloaded and used free of charge. Visual Studio Code with PlatformIO extension has been used under the development of this fork and provides a much more helpful interface and functionality than Arduino IDE. However, VS Code has a steep learning curve and if the intention is to just compile the firmware code and upload to the yoke, then I would suggest using Arduino IDE.<br>
 There are numerous videos on how to get started in VS Code, but here is a [good YT video on the subject](https://www.youtube.com/watch?v=NdgMuZBpyo8).
 
 2) **ArduinoIDE** can be used by simply renaming the topmost "src" folder to "Arduino_FFB_Yoke".
@@ -16,7 +15,7 @@ This is a more advanced option with better functionality and also integration wi
 6) Optionally use the Serial Monitor for debugging 
 
 # Using Arduino IDE
-Arduino IDE is recommended for simplicity. It does not have all the bells and whistles of VS Code.
+Arduino IDE is recommended for simplicity. It does not have all the bells and whistles of VS Code though.<br>
 Download [https://www.arduino.cc/en/software/](https://www.arduino.cc/en/software/)
 
 ## Libraries
@@ -84,3 +83,24 @@ micro.build.pid=0x9998<br>
 micro.build.usb_product="Arduino FFB Yoke"
 
 ![](images/Programming_10.png)
+
+# Experimental speed control feature
+A configurable max velocity setting to stop overspeed on unloaded (i.e hands off) yoke. When there are strong forces and not holding the yoke it can get to a high speed that when slamming into a physical end stop may damage the yoke itself (or you). This configurable setting detects high velocity and brakes the motor until speed decreases. If hands are on yoke and kept in control, the FFB forces are in full unhindered effect.
+
+The speed limiter functionality is initially **disabled** as it can cause electrical interference due to high frequency motor power fluctuations and a processor ***crash***! This in turn may cause the motors to run with full power slamming into an endstop. It can be speculated that keeping the 24V cabling well separated from any 5V or sensor cables may help prevent these problems. I had this working by doing just that, moving all 24V cables away. Before that I did also encounter crashes. However, since this has been reported from users, I decided to remove this feature. By reducing the travel distance on the pitch axis somewhat it creates a "cushion" that help catch the yoke when it is moving quickly anyway, so the feature is not critical.
+
+It can be re-enabled in define.h to try this feature out.:
+
+```// #define ENABLE_SPEED_LIMITER // commented out to disable by default```
+
+The settings tool contains a slider that may be enabled by commenting out the .hide() lines in tool/YokeTool.py for the speed control slider.
+
+```# Hide experimental Velocity Effect slider.
+# Comment out to enable, but note that the functionality
+# must also be enabled in defines.h in the firmwware code
+self.slider_maxVelocityPcnt.hide();
+self.label_maxVelocity.hide();
+self.label_maxVelocity_2.hide();
+```
+> [!Warning]
+> Take care if you enable this and test it out out with hands on the yoke to catch it if it runs away. These runaways happen when an axis is moving rapidly and the speed control engages and starts turning power off and on in rapid succession. This seems to induce(?) voltage interference on the 5V Arduino which makes it crash. It remains unclear what the problems are caused by though. When the speed control works, it is a very helpful feature. 

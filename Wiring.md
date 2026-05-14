@@ -1,14 +1,11 @@
 ***Read the [general wiring guidelines](#general-wiring-guidelines) below first.***
 
-# New SimInvent PCBs wiring schematics
-This wiring schematics is to be used with the new SimInvent PCBs.
+# SimInvent PCBs wiring schematics
 
-![Wiring sketch](images/Electronics/Wiring_Diagram/SimInvent_FFB_Yoke_Wiring_Diagram.jpg)
+![Wiring sketch](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/Wiring_diagram/wiring-sketch.jpg)
 
-# Old Gagagu PCBs wiring schematics
-This wiring schematics is to be used with the Gagagu's older v2.0 PCBs. Use this if you have the older PCBs already. Not recommended for new builds.
-
-![Wiring sketch](images/Electronics/Wiring-sketch_bb.jpg)
+## Legacy Gagagu PCBs wiring
+The original PCBs can be used as well, *with some modifications*. Please refer to the [legacy Electronics guide](Electronics_old.md) for instructions on how to use those.
 
 > [!IMPORTANT]
 > Some connections are not recommended to use connectors on at all. These include the AS5600 modules (encoders) and the IR endstop sensors inside the bottom of the frame (the two up/down sensors on the pitch axes are fine and can be used with standard dupont pin headers). Any glitches on these wires can cause the microcontroller to "crash" and send random impulses to the motors making the yoke "go wild". Or the encoders zero point can be reset with similar results. Just solder these wires directly to the pin or the connector hole! If using a standard hookup connector wire just lift the tab on the housing with a knife or small screwdriver, stick the bare metal part on the pin and solder. Use shrink tube to insulate.

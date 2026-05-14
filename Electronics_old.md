@@ -2,11 +2,12 @@
 > 
 > This section is based on the *original v2.0 hardware* from Gagagu's upstream repo and is **not** recommended for new builds. 
 
-**@PeteDDD** has graciously contributed newly designed high quality circuit boards that are now recommended. These feature a new optimized design and also integrates the TCA9548 chip onboard. 
+**@PeteDDD** has graciously contributed circuit boards that are now recommended. These feature a new optimized design and also integrates the TCA9548 chip onboard. Please refer to the *new* [Electronics section](Electronics).
 
-Please refer to the *new* [Electronics section](Electronics).
+# Wiring diagram
+![Wiring diagram](images/Electronics/Wiring-sketch_bb.jpg)
 
-If you have the older original Gagagu v2.0 PCBs then you may use those boards with some simple modifications of the main PCB. We do not install the 74165N chip or the ROLL_ENC connector. Instead, there are jumpers to be used be placed between some of the pads of the 74165N footprint and from some of the 74HC165N pads to the ROLL_ENC connector pads. This hotwires or re-purposes some of the connector inputs directly to the GPIO pins. This has three advantages. The code gets less complex without handling a mux, we save some bytes in the Flash ROM for other software features and we improve the speed of the code.
+If you have the older original Gagagu v2.0 PCBs then you may use those boards with some ***required*** modifications of the main PCB. We do not install the 74165N chip or the ROLL_ENC connector. Instead, there are jumpers to be used be placed between some of the pads of the 74165N footprint and from some of the 74HC165N pads to the ROLL_ENC connector pads. This hotwires or re-purposes some of the connector inputs directly to the GPIO pins. This has three advantages. The code gets less complex without handling a mux, we save some bytes in the Flash ROM for other software features and we improve the speed of the code.
 
 The Yoke PCB is used exactly as in the original project. Note that the ordering process below from Gagagu implies that the SMD (surface mount) components are mounted *by the factory*. This is recommended if you don't happen to have a good soldering knowledge with super small 0603 resistors and ICs. If you want to solder the Yoke board SMD components yourself lookup the Yoke PCB section of the [Parts List](Parts-List#pcb)
 
