@@ -10,7 +10,7 @@ This is just an example. There are many other viable options, however a cable wi
 ## Yoke controller wiring
 The wiring internally can be done with hookup wire, an ethernet cable as mentioned above or a ribbon cable. You can even use standard wire with pre crimped pin header connectors (or crimp your own). You can also solder the bare wires directly or use conectors.
 
-![Wiring sketch](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/Wiring_diagram/controller-wiring-sketch.jpg)
+![Wiring sketch](https://github.com/barsk/Arduino_FFB_Yoke/blob/main/Electronic/Wiring_diagram/controller-wiring-sketch.jpg)
 
 ### Wiring ground
 All of the components need to be grounded. The ground wiring can be achieved in two ways:
