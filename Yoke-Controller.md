@@ -8,10 +8,9 @@ The wiring from the Yoke PCB through the yoke tube to the main circuit board req
 This is just an example. There are many other viable options, however a cable with a little bit of firmness helps the cable chain to bend smoothly while it still has to be flexible enough to handle the 180 degree roll axis rotations. 
 
 ## Yoke controller wiring
-The wiring internally can be done with hookup wire, an ethernet cable as mentioned above or a ribbon cable. You can even use standard wire with pre crimped pin header connectors (or crimp your own). You can also solder the bare wires directly or use screw terminals.
+The wiring internally can be done with hookup wire, an ethernet cable as mentioned above or a ribbon cable. You can even use standard wire with pre crimped pin header connectors (or crimp your own). You can also solder the bare wires directly or use conectors.
 
-![Yoke wiring Fritzing](images/Electronics/Yoke%20controller%20fritzing.jpg)
-![Yoke PCB wiring](images/Electronics/yoke-board-wiring.jpg)
+![Wiring sketch](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/Wiring_diagram/controller-wiring-sketch.jpg)
 
 ### Wiring ground
 All of the components need to be grounded. The ground wiring can be achieved in two ways:

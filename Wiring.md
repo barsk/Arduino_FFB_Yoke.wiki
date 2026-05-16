@@ -21,8 +21,8 @@ The roll patch panel serves to centrally connect all the wiring from the Left an
 
 *This can be achieved by using the dedicated PCB or making your own perfboard solution.*
 
-### PCB variant
-![roll patch panel](images/Electronics/Roll_Patch_Panel_3D.jpg)
+### PCB variant (recommended)
+![roll patch panel](images/Electronics/Bare_Boards/Roll_Patch_Panel_3D.jpg)
 
 ### Perfboard variant
 Pin headers was used and you can use ready-made breadboard type hookup wires. JST XH headers is another great option.
