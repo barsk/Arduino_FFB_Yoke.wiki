@@ -2,7 +2,7 @@
 
 # SimInvent PCBs wiring schematics
 
-![Wiring sketch](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/Electronic/Wiring_diagram/wiring-sketch.jpg)
+![Wiring sketch](https://github.com/barsk/Arduino_FFB_Yoke/blob/main/Electronic/Wiring_Diagram/wiring-sketch.jpg)
 
 ## Legacy Gagagu PCBs wiring
 The original PCBs can be used as well, *with some modifications*. Please refer to the [legacy Electronics guide](Electronics_old.md) for instructions on how to use those.
