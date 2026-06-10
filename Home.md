@@ -26,6 +26,11 @@ This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/g
 + [Settings tool](YokeTool)
 + [Troubleshooting](Troubleshooting)
 
+# Support 
+The [SimInvent Discord Server Invite Link](https://discord.gg/cZUywYGyt6) is the main support and chat channel for this project. You are welcome to chime in and join the community there!<br>
+**Bug reports**, please create an [Issue](https://github.com/barsk/Arduino_FFB_Yoke/issues) so we can track bugs and issues. 
+
+
 ## Use at your own risk
 > [!Caution]
 > DISCLAIMER! I am not responsible for any damage or injury to man or machine. Be careful when handling electric installations, electronics and mechanics. If handling electrical installations (230V) by yourself is not legal in your country or you feel unsure of your competence, take proffessional help! <br>
