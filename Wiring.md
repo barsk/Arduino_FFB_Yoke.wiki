@@ -5,7 +5,7 @@
 ![Wiring sketch](https://github.com/barsk/Arduino_FFB_Yoke/blob/main/Electronic/Wiring_Diagram/wiring-sketch.jpg)
 
 ## Legacy Gagagu PCBs wiring
-The original PCBs can be used as well, *with some modifications*. Please refer to the [legacy Electronics guide](Electronics_old.md) for instructions on how to use those.
+The original PCBs can be used as well, *with some modifications*. Please refer to the [legacy Electronics guide](Electronics_old) for instructions on how to use those.
 
 > [!IMPORTANT]
 > Some connections are not recommended to use connectors on at all. These include the AS5600 modules (encoders) and the IR endstop sensors inside the bottom of the frame (the two up/down sensors on the pitch axes are fine and can be used with standard dupont pin headers). Any glitches on these wires can cause the microcontroller to "crash" and send random impulses to the motors making the yoke "go wild". Or the encoders zero point can be reset with similar results. Just solder these wires directly to the pin or the connector hole! If using a standard hookup connector wire just lift the tab on the housing with a knife or small screwdriver, stick the bare metal part on the pin and solder. Use shrink tube to insulate.
