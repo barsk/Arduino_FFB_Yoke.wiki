@@ -21,7 +21,7 @@ Here we enable the SERIAL_DEBUG mode and make sure that IR sensors, encoders and
 In the Serial Monitor all Sensor and Button states will be displayed (image from VS Code).
 ![serial debug](images/InitialStart/serial-debug.jpg)  
 * Move the yoke handle fully left & right and make sure the corresponding IR_L and IR_R is showing a "1" at the endstop. Also make sure these are not switched.
-* Move the yoke fully forward and back. The fully inward position corresponds to IR_DN (as this is how an airplane would fly when pushing yoke in). Make sure both endstops are working and not switched.
+* Move the yoke fully forward and back. The fully forward, pushed-in position corresponds to IR_DN (as this is how an airplane would fly when pushing yoke in). Make sure both endstops are working and not switched.
 * When moving the yoke handle from **left to right**, make sure the X-axis (roll) positional value ***increases***.
 * When moving the yoke from **pushed in to pulled out**, i.e pitch down to pitch up, make sure the Y-axis (pitch) positional value ***increases***.
 * Verify that all buttons in the yoke handle are working by pushing on them (also the hat button) and moving the hat up/down/left/right. The corresponding hat up/down/left/right indications in the serial log should be in sync, this is important otherwise the hat directions will be wrong in every game. The other buttons are not important as to which button number they are connected. The buttons are bound individually in game regardless of their number.
@@ -40,7 +40,8 @@ If the above steps are verified, then comment out the SERIAL_DEBUG line and uplo
 1) While keeping **motor power off**, insert the USB connector. The yoke will initiate a calibration but fail with a "sad" beep. This is intended at this step.
 2) Take a good grip on the yoke and hold it steady (to dampen any sudden motion if it malfunctions). 
 3) Now connect 24V power to the motors while holding the yoke. Nothing should happen if everything works correctly!
-4) Now push the calibration button while still holding the yoke steady. (If a slow and steady motion is observed, you can let go of the yoke). 
+4) Now push the calibration button while still holding the yoke steady. If a slow and steady motion is observed, you can let it go in it direction, but still hold it in case it accelerates away - holding it will act as a brake. ***Take care during this as the handle can snap in either axis in an instant and with great force!**
+
 <br>The following is the expected sequence:
     
     1) Motor pulls yoke slowly and fully to **LEFT** roll position. When IR endstop is found it gives a short high pitch beep.
@@ -63,21 +64,10 @@ Try pulling the USB connector out and then reconnect. Yoke pulls in and the yoke
 
 ## Calibration misalignment
 > [!Important]
-> If the yoke axis has been moved, for instance by it being worked on and reassembled, or the pulley was a bit loose and the roll axis is a bit rotated - then a full calibration must be run again. Just push the calibration button! This can even be done when inside a game session if something came loose.
+> If the yoke axis has been moved, for instance by it being worked on and reassembled, or the pulley was a bit loose and the roll axis is a bit rotated - then a full calibration **must** be run again. Just push the calibration button! This can even be done when inside a game session if something came loose.
 
-# Step 5 - Verify Joystick in Windows
+# Step 5 Diagnostics
+Check out the [Troubleshooting](Troubleshooting) section.
 
-The control panel settings is located under **Control panel->Hardware and sound->Devices and printers**
-Under this overview you should be able to locate "Arduino Micro", "SparkFun Pro Micro" (depending on which "board" was selected during compilation) or the name you set yourself via the instructions in the [Firmware section](Firmware). Right click and select **Game device settings**. Another simpler way is to click on the Windows icon on the left hand side in the taskbar and type **joy.cpl** + Enter. This dialog should appear:
-
-![picture 1](images/InitialStart/joy-cpl.jpg)  
-
-Select your game device and click on **Properties**. Verify that the joystick follows the yoke movements perfectly in the Test tab. Click on the buttons and verify that they light up accordingly. The hat should follow the exact movements of the physical one.
-
-![picture 2](images/InitialStart/joy-cpl-properties.jpg)  
-
-> [!NOTE] 
-> Never use the Windows settings to calibrate the joystick axis! No calibration should be done there! The full range of the axis is covered perfectly by the built-in calibration process.
-
-
-
+ [!NOTE] 
+> Never use the Windows Joystick settings to calibrate the joystick axis! No calibration should be done there! The full range of the axis is covered perfectly by the built-in calibration process.

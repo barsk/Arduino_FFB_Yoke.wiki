@@ -1,6 +1,6 @@
 
 # SimInvent FFB Yoke
-This is a fork of the [Gagagu Arduino FFB Yoke 2.0 project](https://github.com/gagagu/Arduino_FFB_Yoke). The goals of this fork was to add new features, achieve a smaller footprint, use cheaper and more accurate AS5600 magnetic encoders and maximize pitch travel distance. As a result, this project now features a total redesign of both hardware and software.
+This is a fork of the [Gagagu Arduino FFB Yoke](https://github.com/gagagu/Arduino_FFB_Yoke). The goals of this fork was to add new features, achieve a smaller footprint, use cheaper and more accurate AS5600 magnetic encoders and maximize pitch travel distance. As a result, this project now features a total redesign of both hardware and software.
 
 ![picture 1](images/21169ba33b6bae37ba7570adfea2a07dccb77aa5b262574a68d43f0db6b112ef.jpg)  
 

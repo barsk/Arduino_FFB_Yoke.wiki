@@ -1,14 +1,10 @@
 3D printed parts are discussed [here](3D-Print).
 
-# Bearings and lubrication
-> [!Important]
-> Be careful when handling the MGN12H carriages so the balls don't fall out. This is extremely easy to do if the rails they are mounted on are drawn outward. If there is just the slightest misalignment when reinserting the rail, the balls will fly everywhere. Yes, I did that. If you need to pull the rail out for whatever reason, do push the plastic factory support thing in to protect the balls, *back to back*, with the carriages and rail laying upside down. If you happen to repeat my mistake or need to replace some balls, pull the rail out upside down super gently and then pack the steel wire frame and balls with grease! That will keep them in place and help replacing missing balls. There should always be a gap in the line of balls of at least one or two balls.
+# Linear bearings 
+> [!Note]
+> Be careful when handling the MGN12H carriages so the balls don't fall out. This is extremely easy to do if the rails they are mounted on are drawn out. If there is just the slightest misalignment when reinserting the rail, the balls will fly everywhere. If you are unlucky or need to replace some balls, pull the rail out upside down super gently and then pack the steel wire frame and balls with grease. That will keep the balls in place and help replacing missing ones. There should always be a gap in the line of balls of at least one or two balls.
 
-The carriages come dry practically without grease. Online guides sometimes recommend grease with PTFE or MoS2 additives. These are **not good** for bearings with rolling balls! Instead of rolling, the balls will slide and be grinded flat on one side. 
-A standard NLGI 2 or 1 (1 is lighter) grease is recommended, but the specifics are pretty hard to figure out. I chose a tube of CRC Multi Grease which is cheap and has precisely the right properties as far as I could figure out. A NLGI 1 type grease might have provided less friction, but it works fine with what I got. Use a syringe with a wide blunt tip to push the grease in. Here is a good video on the cleaning and lubrication of the linear guides: https://www.youtube.com/watch?v=VAqJu8tbPJg
-
-> [!Tip]
-> The circular bearings for the pulleys are greased from factory. By gently removing the dust protection on both sides with a sharpie, scalpel or similar one can remove that grease with brake cleaner and compressed air to blow it clean. Then put some light oil in and replace the dust protection and you have some easy rolling bearings!
+The carriages come  practically dry without grease. Online guides sometimes recommend grease with PTFE or MoS2 additives. These are no good for bearings with rolling balls as the balls will slide and be grinded flat on one side. A standard NLGI 1 or 0 (0 is lighter) grease is recommended, but the specifics are pretty hard to figure out. Going below NLGI 0 (i.e 00 or using oil) will probably mean it will leak away. Brush cutters and trimmers uses NLGI 0 grease in their gearboxes, and that may be a very good otion. Use a syringe with a wide blunt tip to push the grease in. Here is a good video on the cleaning and lubrication of the linear guides: https://www.youtube.com/watch?v=VAqJu8tbPJg
 
 # Frame assembly preparations
 
@@ -23,7 +19,7 @@ Attach the two IR sensors to the bottom of the frame, *with wiring attached*, as
 
 
 # Mounting to the bottom board 
-You can use 4.2 mm wood screws to attach items to the board, which I did, or if using machine screws then secure with standard nuts, or on a wooden board you can use punch in wood nuts. There are many options. It is also possible to CNC route the board. I have the board as a **3D model with threaded holes as a STEP file** that you may use to machine the board in any way you like. However a simple wooden board, 18 mm thick of MDF, plywood or even plain pine is a fully working solution. 
+You can use 4.2 mm wood screws to attach items to the board or if using machine screws then secure with standard nuts, or on a wooden board you can use punch in wood nuts. There are many options. It is also possible to CNC route the board. I have the board as a **3D model with threaded holes as a STEP file** that you may use to machine the board in any way you like. However a simple wooden board, 18 mm thick of MDF, plywood or even plain pine is a fully working solution. 
 
 Mounting screw for a simple all-in-one solution. No nuts needed.<br>
 ![screw](images/mount-screw.jpg)
@@ -68,7 +64,7 @@ Start by placing the **rightmost rail** (the one nearest the pitch belt) accordi
 
 ![picture 1](images/9d14379d00597f1616fd5651a0fdb557614d9150ea63c87a51c87124a31c8690.jpg)  
 
-***Hopefully you now have two rails that are perfectly parallel with each other with no binding!***
+***Make sure the rails are perfectly parallel with each other with no binding!***
 
 ## Mounting other components
 You may mark out the components position by the drill template and that should be fine. This especially goes for the PCB standoffs. For the pitch axis motor and pulley components it is possible to do it in another way described below.
@@ -121,13 +117,13 @@ Another solution is to use a **mount paste for carbon components on bikes** (als
 
 11) Push the frame clamp against the front bearing and secure the inner frame clamp with a M4 screw and nut. Tighten it well! Slippage here will cause slop in pitch travel, and will compromise the accuracy of the roll encoder as it affects the magnet gap.
 
-12) Put the 12T motor pulley into the belt and *simultaneously push both the motor pulley and 56T pulley in *tight* with the frame*. You will now see if the belt tension is right. It should take up the slack and just a bit more, but not be tight! That will only cause friction. If not correct remove the motor and adjust the bracket. 
+12) Put the 12T motor pulley into the belt and *simultaneously push both the motor pulley and 56T pulley in *tight* with the frame*. You will now see if the belt tension is right. It should take up the slack, but not be tight! That will only cause friction and bearing wear. If not correct remove the motor and adjust the bracket. 
 > [!Important]
 > When removing or inserting the motor pulley and belt, always use the technique as above of releasing the hose clamp and sliding the two pulleys *simultaneously* in or out. There will be a lot of side force otherwise if you try to force the motor pulley off with the belt tight.
 
 13) Roll the big 56T pulley back and forth.  This will help center the motor pulley in the correct spot with the belt centered. Now tighten the motor pulley.
 
-14) Make sure the 56T pulley is fully tight to the spacer and bearing and that the centering marker is aligned with the slotted hole in the tube. Now secure the 56T pulley *tightly* with the tube hose clamp (of the type specified in the parts list and shown in the picture below. Just any hose clamp may not work here. We need one that clamps really tightly and evenly). You can start with some moderate torque, but likely you will encounter some slipping when testing and need to come back and tighten further. The carbon fiber tube can take surprisingly high loads here, but do take it step by step to be sure.<br>*Note that slippage here may also affect the magnet gap!* <br><br>
+14) Make sure the 56T pulley is fully tight to the spacer and bearing and that the centering marker is aligned with the slotted hole in the tube. Now secure the 56T pulley *tightly* with the tube hose clamp (of the type specified in the parts list and shown in the picture below. Just any hose clamp may not work here. We need one that clamps really tightly and evenly). The carbon fiber tube can take surprisingly high loads here, but do take it step by step to be sure.<br>*Note that slippage here may also affect the magnet gap if the pulley moves in the Y-direction.* <br><br>
 The picture shows the pulleys and belt halfway inserted.
 ![pulley insertion](images/Frame/remove%20pulleys%20and%20belt.jpg)
 
@@ -139,13 +135,18 @@ The picture shows the pulleys and belt halfway inserted.
 ![picture 8](images/056a4feb475ed51e2f4c74b666fda97b694365238b6def978875562100824b5a.jpg)  
 
 # Pitch pulley assembly
+
+> [!Note]
+> An older version pulley assembly used planetary gears and 30T pullies which added friction and backlash rattle on vibrations effects. The new version uses 14T pulleys on moth motor and idler end and a 720 mm belt. The motor mount to use is now the same as used on roll axis. The pitch motor mount and the belt fastener is updated from the previous design and **must be used** so that the belt alignes correctly in height.
+
+## Pulley assembly
 1) Melt in the M4 threads in the two holes in the Pulley L (Left) Mount as seen here.
 
 ![Brass threads](images/brass-threads.jpg)
 
-2) Assemble the 30T pulley which is composed of three parts with 3 M3x30 socketed hex screws. Before tightening the screws fully insert the pitch axis magnet mount. This acts as a centering piece for the three pulley parts, helping get the magnet perfectly centered. Make sure it is fully seated as this will define the magnet to encoder distance. Fully tighten the screws, but carefully. This is plastic.
+2) Assemble the 14T pulley which is composed of three parts with M3x30 socketed hex screws. **Before** tightening the screws fully insert the pitch axis magnet mount. This acts as a centering piece for the three pulley parts, helping get all parts and magnet perfectly centered. Make sure it is fully seated as this will define the magnet to encoder distance. Tighten the screws fully, but carefully. This is plastic.
 
-![picture 3](images/eb9107706227d2f6e11fcd1071f7854faf3054b727185979b6de82f265e5a7d6.jpg)  
+![picture 3](images/Pitch/14T_pulley_idler.jpg)  
 
 3) Insert the magnet from the AS5600 module package. There should be a diametrically magnetized magnet in the package 4 mm in diameter.
 
@@ -155,7 +156,8 @@ The picture shows the pulleys and belt halfway inserted.
 
 ![Pitch pulley outer](images/Pitch/pitch%20pulley%20outer.jpg)
 
-![Pitch pulley inner](images/Pitch/pitch%20axis%20magnet.jpg)
+![Pitch pulley inner](images/Pitch/pitch%20axis%20magnet.jpg)<br>
+*Note, these images show the older 30T pulley with three M3 screws.*
 
 6) Mount the encoder bracket and encoder with the IC facing inwards. Make sure the distance inside for the magnet and IC is about 1.6 mm. The recommended distance is between 0.5 to 3 mm so we aim somewhere between. The magnet face should line up pretty much with the face of the bracket when looking inside, that is one way to ensure the gap. The design when properly assembled should put the magnet correct by itself. If the magnet holder is loose you might have to apply some CA glue to it.  
 > [!Note] 
@@ -179,10 +181,10 @@ The motor mount should be the same distance from the right edge (0.5 mm), but wa
 7) Put the heat sink on the motor. Be careful to not move the outer thin metal casing of the motor (it is the motor magnet!). 
 8) Put the motor mount to its position, but do not mount screws yet.
 9) Mount the motor on the motor mount.
-10) Put the 30T metal pulley in the belt and then onto the motor axle.
-11) Tighten the belt some, but not much. It should take out the slack and just a little bit more. Too much just adds friction! 
+10) Put the 14T metal pulley in the belt and then onto the motor axle.
+11) Tighten the belt to take out the slack, but not too tight. Too much just adds friction and bearing wear! 
 12) Tighten the screws.
-13) Clamp down the belt with the belt clamp and M4 screws. Not much force is needed. Push the clamp down with a finger to make it flat before tightening slightly. 
+13) Clamp down the belt *gently* with the belt clamp and M4 screws, careful to not damage the belt. Push the clamp down with a finger to make it flat before tightening the screws. 
 
 ![picture 11](images/586192bde3df57644a383aedc942f37b159b3eecdab6fc77582b5a8502e853c4.jpg)  
 
@@ -191,14 +193,16 @@ The yoke handle is printed according to instructions in 3D print. It is assemble
 
 Cut the tube length so that it sits close to the casing front panel when fully pushed in, but don't go too close as a bit of free hand space is needed. You can always cut a little more later, but you cannot restore the tube if cut too short... **I have my tube length at 370 mm.**
 
-The handle is attached to the tube with a hose clamp of same type as that to the 56T roll pulley.  Gently rub the end of the tube with a 120 sandpaper where the clamp piece will go and also the inside of the clamp piece. Insert the **Yoke Tube Insert** for strength, and slide on the yoke handle. Align the yoke with the pulley center mark and tighten the hose clamp.  
+The handle is attached to the tube with either a hose clamp of same type as that to the 56T roll pulley, or with a 31.8 mm bicycle saddle clamp. I used one with a lever so I can quickly adjust or remove the handle, but if you choose a sturdy one rated for 6 nm preferably you can use one without a lever for a nicer look. Note that there is an inner ridge that should go to the *outside* of the handle clamping endpiece. ![saddle-clamp-lever | width=200p](images/saddle-clamp-lever.jpg) 
+
+Gently rub the end of the tube with a 120 sandpaper where the clamp piece will go and also the inside of the clamp piece. Insert the **Yoke Tube Insert** for strength, and slide on the yoke handle. Align the yoke with the pulley center mark and tighten the hose clamp.  
 
 # Cable chain
 The cable chain consists of two anchor points, one on the frame and one on a post at the end of the left rail and rotated 45 degrees. See pictures, or the drill template (drawing) for a guide to where to position the post. From one end of the anchor point we have 12-13 normal chain links, and **one** "endLink" that is simply a double male so it can attach to both female points at the end of the chain and the anchor points. See the [3D print guide](3D-Print#chain-link) for details.
 
 The links are placed with the solid end pointing outwards, and the link covers on the inside. At the frame we guide the wiring from the patch panel and the yoke cable through the chain link. I found that the best solution was to let the frame wires go through all links, while the yoke cable enters the chain on the third link, where the cover is left out and we have a hole.
 
-The cable chain may catch at the heatsink fan screws, but if you rotate the heatsink just a little bit inwards, the cable chain runs free.
+The cable chain may catch at the heatsink fan screws, but if you rotate the heatsink just a little bit inwards the cable chain runs free. Two fan mount screws diagonally attached is sufficient.
 
 ![cable chain](images/cable-chain.jpg)
 
@@ -230,6 +234,6 @@ Some rubber feet if you are desk mounting are necessary. I recommend using some 
 
 # The end result
 
-Mine looks like this. I would be glad if you could post *your* pictures in the Thingiverse Makes section.
+Mine looks like this. I would be glad if you could post *your* pictures in the Thingiverse Makes section, or in the Discord server.
 
 ![My make](images/top%20view.jpg)

@@ -1,5 +1,7 @@
 # SimInvent FFB settings tool
 
+The latest version of the tool is available in the [Releases](https://github.com/barsk/Arduino_FFB_Yoke/Releases) section.<br>It can also be run from Python [here](https://github.com/barsk/Arduino_FFB_Yoke/tree/main/tool/settings_tool/).
+
 ## Overview
 This tool is used for settings of total gain (force power) for each axis, motor start power (pwm), pitch travel range, default spring force (for non-FFB games) and max velocity which limits how fast an unhindered yoke can move. Just hover over each setting in the tool for a detailed tooltip explanation.
 

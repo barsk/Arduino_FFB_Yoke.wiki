@@ -1,6 +1,34 @@
 ## First run verification
 Make sure you have followed the guidelines of the [First Run](First-Run) section. 
 
+
+ # Tools and diagnostics
+
+ ## FFBTestTool
+ This tool will test each and every FFB effect with exactly the parameters the Microsoft PID Specification documents. This tests the exact same protocol that a game uses. The tool will also graphically show the Joystick position that has been sent by the device.
+ It will show the Joystick position reported to Windows.  
+
+ > [!Caution]
+ > With this tool you can specify the maximum amount of force that can be produced (Magnitude=10000). If doing so more than 3-4 seconds the motors may overheat! Never try it without motor heatsinks and fans. Running lower magnitudes and in short bursts is fine.
+ 
+ ## Verify Joystick and in Windows Joystick control panel
+ > hSows the Joystick position, same as FFBTestTool, plus buttons. 
+
+The control panel settings is located under **Control panel->Hardware and sound->Devices and printers**
+Under this overview you should be able to locate "Arduino Micro", "SparkFun Pro Micro" (depending on which "board" was selected during compilation) or the name you set yourself via the instructions in the [Firmware section](Firmware). Right click and select **Game device settings**. Another simpler way is to click on the Windows icon on the left hand side in the taskbar and type **joy.cpl** + Enter. This dialog should appear:
+
+![picture 1](images/InitialStart/joy-cpl.jpg)  
+
+Select your game device and click on **Properties**. Verify that the joystick follows the yoke movements perfectly in the Test tab. Click on the buttons and verify that they light up accordingly. The hat should follow the exact movements of the physical one.
+
+![picture 2](images/InitialStart/joy-cpl-properties.jpg)  
+
+> [!NOTE] 
+> Never use the Windows settings to calibrate the joystick axis! No calibration should be done there! The full range of the axis is covered perfectly by the built-in calibration process.
+
+
+
+
 ## Glitch alert!
 > [!IMPORTANT]
 >If the yoke has been set up and working and it then suddenly is making weird things like slamming full force into a physical endstop, becoming unresponsive or behaving with jerky motion when turning the wheel back and forth - then it is very likely you have a glitch in the wiring. Please solder all wire connections near moving parts. This includes
